@@ -1,0 +1,9733 @@
+{
+  "format": "GOOD",
+  "version": 2,
+  "kamera_version": "1.3.14",
+  "source": "Inventory_Kamera",
+  "weapons": [
+    {
+      "key": "ThunderingPulse",
+      "level": 80,
+      "ascension": 5,
+      "refinement": 1,
+      "location": "Tartaglia",
+      "lock": false,
+      "id": 1
+    },
+    {
+      "key": "LostPrayerToTheSacredWinds",
+      "level": 90,
+      "ascension": 6,
+      "refinement": 1,
+      "location": "Mona",
+      "lock": false,
+      "id": 0
+    },
+    {
+      "key": "SkywardSpine",
+      "level": 80,
+      "ascension": 5,
+      "refinement": 1,
+      "location": "HuTao",
+      "lock": false,
+      "id": 2
+    },
+    {
+      "key": "SkywardBlade",
+      "level": 80,
+      "ascension": 5,
+      "refinement": 1,
+      "location": "Bennett",
+      "lock": false,
+      "id": 3
+    },
+    {
+      "key": "TheStringless",
+      "level": 90,
+      "ascension": 6,
+      "refinement": 1,
+      "location": "Fischl",
+      "lock": false,
+      "id": 4
+    },
+    {
+      "key": "TheWidsith",
+      "level": 90,
+      "ascension": 6,
+      "refinement": 1,
+      "location": "",
+      "lock": false,
+      "id": 5
+    },
+    {
+      "key": "UltimateOverlordsMegaMagicSword",
+      "level": 90,
+      "ascension": 6,
+      "refinement": 5,
+      "location": "Chongyun",
+      "lock": false,
+      "id": 6
+    },
+    {
+      "key": "KagotsurubeIsshin",
+      "level": 90,
+      "ascension": 6,
+      "refinement": 1,
+      "location": "KamisatoAyaka",
+      "lock": false,
+      "id": 7
+    },
+    {
+      "key": "FavoniusSword",
+      "level": 90,
+      "ascension": 6,
+      "refinement": 2,
+      "location": "Jean",
+      "lock": false,
+      "id": 8
+    },
+    {
+      "key": "BalladOfTheBoundlessBlue",
+      "level": 80,
+      "ascension": 5,
+      "refinement": 5,
+      "location": "ShikanoinHeizou",
+      "lock": false,
+      "id": 9
+    },
+    {
+      "key": "PrototypeAmber",
+      "level": 80,
+      "ascension": 5,
+      "refinement": 1,
+      "location": "Neuvillette",
+      "lock": false,
+      "id": 10
+    },
+    {
+      "key": "SacrificialFragments",
+      "level": 80,
+      "ascension": 5,
+      "refinement": 1,
+      "location": "Sucrose",
+      "lock": false,
+      "id": 11
+    },
+    {
+      "key": "DragonsBane",
+      "level": 80,
+      "ascension": 5,
+      "refinement": 1,
+      "location": "RaidenShogun",
+      "lock": false,
+      "id": 12
+    },
+    {
+      "key": "PrototypeRancour",
+      "level": 80,
+      "ascension": 5,
+      "refinement": 2,
+      "location": "",
+      "lock": false,
+      "id": 13
+    },
+    {
+      "key": "MappaMare",
+      "level": 70,
+      "ascension": 4,
+      "refinement": 1,
+      "location": "Nahida",
+      "lock": false,
+      "id": 14
+    },
+    {
+      "key": "FavoniusCodex",
+      "level": 70,
+      "ascension": 4,
+      "refinement": 1,
+      "location": "Barbara",
+      "lock": false,
+      "id": 15
+    },
+    {
+      "key": "FavoniusLance",
+      "level": 70,
+      "ascension": 4,
+      "refinement": 2,
+      "location": "Xiangling",
+      "lock": false,
+      "id": 16
+    },
+    {
+      "key": "TheDockhandsAssistant",
+      "level": 70,
+      "ascension": 4,
+      "refinement": 1,
+      "location": "Furina",
+      "lock": false,
+      "id": 17
+    },
+    {
+      "key": "SacrificialSword",
+      "level": 70,
+      "ascension": 4,
+      "refinement": 2,
+      "location": "Xingqiu",
+      "lock": false,
+      "id": 18
+    },
+    {
+      "key": "Rust",
+      "level": 60,
+      "ascension": 3,
+      "refinement": 2,
+      "location": "",
+      "lock": false,
+      "id": 19
+    },
+    {
+      "key": "EyeOfPerception",
+      "level": 60,
+      "ascension": 3,
+      "refinement": 2,
+      "location": "Ningguang",
+      "lock": false,
+      "id": 20
+    },
+    {
+      "key": "ToukabouShigure",
+      "level": 60,
+      "ascension": 3,
+      "refinement": 5,
+      "location": "Lynette",
+      "lock": false,
+      "id": 21
+    },
+    {
+      "key": "LionsRoar",
+      "level": 60,
+      "ascension": 3,
+      "refinement": 1,
+      "location": "",
+      "lock": false,
+      "id": 22
+    },
+    {
+      "key": "FavoniusWarbow",
+      "level": 50,
+      "ascension": 2,
+      "refinement": 1,
+      "location": "Diona",
+      "lock": false,
+      "id": 23
+    },
+    {
+      "key": "WavebreakersFin",
+      "level": 50,
+      "ascension": 2,
+      "refinement": 1,
+      "location": "Chevreuse",
+      "lock": false,
+      "id": 24
+    },
+    {
+      "key": "TheFlute",
+      "level": 40,
+      "ascension": 1,
+      "refinement": 5,
+      "location": "Traveler",
+      "lock": false,
+      "id": 25
+    },
+    {
+      "key": "PrototypeAmber",
+      "level": 20,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "Lisa",
+      "lock": false,
+      "id": 26
+    },
+    {
+      "key": "DragonspineSpear",
+      "level": 20,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "YunJin",
+      "lock": false,
+      "id": 27
+    },
+    {
+      "key": "TheBell",
+      "level": 20,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "",
+      "lock": false,
+      "id": 28
+    },
+    {
+      "key": "Rust",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "Amber",
+      "lock": false,
+      "id": 30
+    },
+    {
+      "key": "SwordOfNarzissenkreuz",
+      "level": 20,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "Kaeya",
+      "lock": false,
+      "id": 29
+    },
+    {
+      "key": "Rust",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "",
+      "lock": false,
+      "id": 31
+    },
+    {
+      "key": "Rust",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "",
+      "lock": false,
+      "id": 32
+    },
+    {
+      "key": "SacrificialBow",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "",
+      "lock": false,
+      "id": 33
+    },
+    {
+      "key": "SacrificialBow",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "Aloy",
+      "lock": false,
+      "id": 34
+    },
+    {
+      "key": "SacrificialBow",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "KujouSara",
+      "lock": false,
+      "id": 35
+    },
+    {
+      "key": "SacrificialBow",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "Collei",
+      "lock": false,
+      "id": 36
+    },
+    {
+      "key": "TheStringless",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "Faruzan",
+      "lock": false,
+      "id": 37
+    },
+    {
+      "key": "TheStringless",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "",
+      "lock": false,
+      "id": 38
+    },
+    {
+      "key": "FavoniusWarbow",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "",
+      "lock": false,
+      "id": 39
+    },
+    {
+      "key": "FavoniusWarbow",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "Gorou",
+      "lock": false,
+      "id": 40
+    },
+    {
+      "key": "EyeOfPerception",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "",
+      "lock": false,
+      "id": 41
+    },
+    {
+      "key": "EyeOfPerception",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "",
+      "lock": false,
+      "id": 42
+    },
+    {
+      "key": "MappaMare",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "",
+      "lock": false,
+      "id": 43
+    },
+    {
+      "key": "MappaMare",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "",
+      "lock": false,
+      "id": 44
+    },
+    {
+      "key": "SacrificialFragments",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "",
+      "lock": false,
+      "id": 45
+    },
+    {
+      "key": "SacrificialFragments",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "",
+      "lock": false,
+      "id": 46
+    },
+    {
+      "key": "SacrificialFragments",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "Yanfei",
+      "lock": false,
+      "id": 47
+    },
+    {
+      "key": "FavoniusCodex",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "",
+      "lock": false,
+      "id": 48
+    },
+    {
+      "key": "FavoniusCodex",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "",
+      "lock": false,
+      "id": 49
+    },
+    {
+      "key": "FavoniusLance",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "Yaoyao",
+      "lock": false,
+      "id": 50
+    },
+    {
+      "key": "FavoniusLance",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "Rosaria",
+      "lock": false,
+      "id": 51
+    },
+    {
+      "key": "DragonsBane",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "Thoma",
+      "lock": false,
+      "id": 52
+    },
+    {
+      "key": "PortablePowerSaw",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "",
+      "lock": false,
+      "id": 53
+    },
+    {
+      "key": "Akuoumaru",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "Diluc",
+      "lock": false,
+      "id": 54
+    },
+    {
+      "key": "LuxuriousSeaLord",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 5,
+      "location": "Noelle",
+      "lock": false,
+      "id": 55
+    },
+    {
+      "key": "Rainslasher",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "",
+      "lock": false,
+      "id": 56
+    },
+    {
+      "key": "Rainslasher",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "Razor",
+      "lock": false,
+      "id": 57
+    },
+    {
+      "key": "Rainslasher",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "Dori",
+      "lock": false,
+      "id": 58
+    },
+    {
+      "key": "Rainslasher",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "Beidou",
+      "lock": false,
+      "id": 59
+    },
+    {
+      "key": "Rainslasher",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "",
+      "lock": false,
+      "id": 60
+    },
+    {
+      "key": "SacrificialGreatsword",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "",
+      "lock": false,
+      "id": 61
+    },
+    {
+      "key": "SacrificialGreatsword",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "",
+      "lock": false,
+      "id": 62
+    },
+    {
+      "key": "SacrificialGreatsword",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "",
+      "lock": false,
+      "id": 63
+    },
+    {
+      "key": "SacrificialGreatsword",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "",
+      "lock": false,
+      "id": 64
+    },
+    {
+      "key": "TheBell",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "",
+      "lock": false,
+      "id": 65
+    },
+    {
+      "key": "TheBell",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "",
+      "lock": false,
+      "id": 67
+    },
+    {
+      "key": "TheBell",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "",
+      "lock": false,
+      "id": 66
+    },
+    {
+      "key": "TheBell",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "",
+      "lock": false,
+      "id": 68
+    },
+    {
+      "key": "FavoniusGreatsword",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "Freminet",
+      "lock": false,
+      "id": 69
+    },
+    {
+      "key": "FavoniusGreatsword",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "",
+      "lock": false,
+      "id": 70
+    },
+    {
+      "key": "FavoniusGreatsword",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "",
+      "lock": false,
+      "id": 71
+    },
+    {
+      "key": "FavoniusGreatsword",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "Sayu",
+      "lock": false,
+      "id": 72
+    },
+    {
+      "key": "TheDockhandsAssistant",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "Nilou",
+      "lock": false,
+      "id": 73
+    },
+    {
+      "key": "SacrificialSword",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "",
+      "lock": false,
+      "id": 74
+    },
+    {
+      "key": "TheFlute",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "Kirara",
+      "lock": false,
+      "id": 75
+    },
+    {
+      "key": "TheFlute",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "",
+      "lock": false,
+      "id": 76
+    },
+    {
+      "key": "FavoniusSword",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "Qiqi",
+      "lock": false,
+      "id": 77
+    },
+    {
+      "key": "DullBlade",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "TravelerHydro",
+      "lock": false,
+      "id": 0
+    },
+    {
+      "key": "WasterGreatsword",
+      "level": 1,
+      "ascension": 0,
+      "refinement": 1,
+      "location": "Gaming",
+      "lock": false,
+      "id": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "setKey": "GoldenTroupe",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 20,
+      "substats": [
+        {
+          "key": "eleMas",
+          "value": 37.0
+        },
+        {
+          "key": "critRate_",
+          "value": 9.7
+        },
+        {
+          "key": "enerRech_",
+          "value": 13.6
+        },
+        {
+          "key": "atk_",
+          "value": 5.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 0
+    },
+    {
+      "setKey": "GoldenTroupe",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 20,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 17.5
+        },
+        {
+          "key": "atk_",
+          "value": 9.3
+        },
+        {
+          "key": "critRate_",
+          "value": 7.4
+        },
+        {
+          "key": "eleMas",
+          "value": 19.0
+        }
+      ],
+      "location": "Fischl",
+      "lock": false,
+      "id": 1
+    },
+    {
+      "setKey": "GoldenTroupe",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 20,
+      "substats": [
+        {
+          "key": "def",
+          "value": 39.0
+        },
+        {
+          "key": "critRate_",
+          "value": 7.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 13.2
+        },
+        {
+          "key": "eleMas",
+          "value": 37.0
+        }
+      ],
+      "location": "Furina",
+      "lock": false,
+      "id": 2
+    },
+    {
+      "setKey": "GoldenTroupe",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 20,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 5.8
+        },
+        {
+          "key": "enerRech_",
+          "value": 16.8
+        },
+        {
+          "key": "eleMas",
+          "value": 54.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 12.4
+        }
+      ],
+      "location": "Fischl",
+      "lock": false,
+      "id": 3
+    },
+    {
+      "setKey": "GoldenTroupe",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 21.0
+        },
+        {
+          "key": "atk_",
+          "value": 9.9
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.8
+        },
+        {
+          "key": "def_",
+          "value": 12.4
+        }
+      ],
+      "location": "Furina",
+      "lock": false,
+      "id": 4
+    },
+    {
+      "setKey": "GoldenTroupe",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "critRate_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 11.7
+        },
+        {
+          "key": "atk",
+          "value": 19.0
+        },
+        {
+          "key": "hp_",
+          "value": 15.2
+        },
+        {
+          "key": "hp",
+          "value": 478.0
+        }
+      ],
+      "location": "Furina",
+      "lock": false,
+      "id": 5
+    },
+    {
+      "setKey": "GoldenTroupe",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 25.1
+        },
+        {
+          "key": "hp",
+          "value": 209.0
+        },
+        {
+          "key": "critRate_",
+          "value": 3.5
+        },
+        {
+          "key": "eleMas",
+          "value": 19.0
+        }
+      ],
+      "location": "Kirara",
+      "lock": false,
+      "id": 6
+    },
+    {
+      "setKey": "GoldenTroupe",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "critDMG_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "hp_",
+          "value": 16.3
+        },
+        {
+          "key": "critRate_",
+          "value": 6.6
+        },
+        {
+          "key": "atk",
+          "value": 29.0
+        },
+        {
+          "key": "atk_",
+          "value": 4.1
+        }
+      ],
+      "location": "Fischl",
+      "lock": false,
+      "id": 7
+    },
+    {
+      "setKey": "MarechausseeHunter",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 20,
+      "substats": [
+        {
+          "key": "def",
+          "value": 37.0
+        },
+        {
+          "key": "critRate_",
+          "value": 2.7
+        },
+        {
+          "key": "critDMG_",
+          "value": 23.3
+        },
+        {
+          "key": "atk",
+          "value": 39.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 8
+    },
+    {
+      "setKey": "MarechausseeHunter",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 20,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 17.9
+        },
+        {
+          "key": "critRate_",
+          "value": 3.9
+        },
+        {
+          "key": "eleMas",
+          "value": 82.0
+        },
+        {
+          "key": "hp_",
+          "value": 4.7
+        }
+      ],
+      "location": "RaidenShogun",
+      "lock": false,
+      "id": 9
+    },
+    {
+      "setKey": "MarechausseeHunter",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 20,
+      "substats": [
+        {
+          "key": "hp_",
+          "value": 14.6
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.8
+        },
+        {
+          "key": "atk_",
+          "value": 14.0
+        },
+        {
+          "key": "def_",
+          "value": 7.3
+        }
+      ],
+      "location": "Neuvillette",
+      "lock": false,
+      "id": 10
+    },
+    {
+      "setKey": "MarechausseeHunter",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 20,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 11.3
+        },
+        {
+          "key": "hp",
+          "value": 1016.0
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.8
+        }
+      ],
+      "location": "Neuvillette",
+      "lock": false,
+      "id": 11
+    },
+    {
+      "setKey": "MarechausseeHunter",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 20.2
+        },
+        {
+          "key": "hp",
+          "value": 448.0
+        },
+        {
+          "key": "atk",
+          "value": 31.0
+        },
+        {
+          "key": "critRate_",
+          "value": 2.7
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 12
+    },
+    {
+      "setKey": "MarechausseeHunter",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "hydro_dmg_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 10.4
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.8
+        },
+        {
+          "key": "def",
+          "value": 35.0
+        },
+        {
+          "key": "atk_",
+          "value": 15.2
+        }
+      ],
+      "location": "Neuvillette",
+      "lock": false,
+      "id": 13
+    },
+    {
+      "setKey": "MarechausseeHunter",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "critDMG_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 18.7
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.8
+        },
+        {
+          "key": "hp",
+          "value": 448.0
+        },
+        {
+          "key": "hp_",
+          "value": 9.9
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 14
+    },
+    {
+      "setKey": "MarechausseeHunter",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "critDMG_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 5.8
+        },
+        {
+          "key": "enerRech_",
+          "value": 11.0
+        },
+        {
+          "key": "critRate_",
+          "value": 10.5
+        },
+        {
+          "key": "hp",
+          "value": 478.0
+        }
+      ],
+      "location": "Neuvillette",
+      "lock": false,
+      "id": 15
+    },
+    {
+      "setKey": "GildedDreams",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 20,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 14.6
+        },
+        {
+          "key": "enerRech_",
+          "value": 4.5
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.8
+        },
+        {
+          "key": "eleMas",
+          "value": 77.0
+        }
+      ],
+      "location": "Nahida",
+      "lock": false,
+      "id": 16
+    },
+    {
+      "setKey": "GildedDreams",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 4.5
+        },
+        {
+          "key": "critRate_",
+          "value": 3.1
+        },
+        {
+          "key": "critDMG_",
+          "value": 15.5
+        },
+        {
+          "key": "hp",
+          "value": 866.0
+        }
+      ],
+      "location": "Lynette",
+      "lock": false,
+      "id": 17
+    },
+    {
+      "setKey": "GildedDreams",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "eleMas",
+      "level": 20,
+      "substats": [
+        {
+          "key": "def",
+          "value": 35.0
+        },
+        {
+          "key": "critRate_",
+          "value": 10.5
+        },
+        {
+          "key": "enerRech_",
+          "value": 11.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 5.4
+        }
+      ],
+      "location": "Nahida",
+      "lock": false,
+      "id": 18
+    },
+    {
+      "setKey": "GildedDreams",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "dendro_dmg_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 16.8
+        },
+        {
+          "key": "def",
+          "value": 37.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 14.0
+        },
+        {
+          "key": "atk_",
+          "value": 5.3
+        }
+      ],
+      "location": "Nahida",
+      "lock": false,
+      "id": 19
+    },
+    {
+      "setKey": "GildedDreams",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "critRate_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 5.8
+        },
+        {
+          "key": "critDMG_",
+          "value": 11.7
+        },
+        {
+          "key": "def",
+          "value": 37.0
+        },
+        {
+          "key": "hp_",
+          "value": 13.4
+        }
+      ],
+      "location": "Nahida",
+      "lock": false,
+      "id": 20
+    },
+    {
+      "setKey": "GildedDreams",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "def_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 5.8
+        },
+        {
+          "key": "critRate_",
+          "value": 2.7
+        },
+        {
+          "key": "critDMG_",
+          "value": 28.0
+        },
+        {
+          "key": "def",
+          "value": 42.0
+        }
+      ],
+      "location": "Noelle",
+      "lock": false,
+      "id": 21
+    },
+    {
+      "setKey": "DeepwoodMemories",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 20,
+      "substats": [
+        {
+          "key": "eleMas",
+          "value": 37.0
+        },
+        {
+          "key": "atk",
+          "value": 18.0
+        },
+        {
+          "key": "atk_",
+          "value": 19.8
+        },
+        {
+          "key": "enerRech_",
+          "value": 11.0
+        }
+      ],
+      "location": "Nahida",
+      "lock": false,
+      "id": 22
+    },
+    {
+      "setKey": "EmblemOfSeveredFate",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 20,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 9.3
+        },
+        {
+          "key": "atk",
+          "value": 16.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 6.2
+        },
+        {
+          "key": "eleMas",
+          "value": 72.0
+        }
+      ],
+      "location": "Xiangling",
+      "lock": false,
+      "id": 23
+    },
+    {
+      "setKey": "EmblemOfSeveredFate",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 20,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 29.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 11.0
+        },
+        {
+          "key": "critRate_",
+          "value": 9.3
+        },
+        {
+          "key": "atk_",
+          "value": 4.1
+        }
+      ],
+      "location": "Xingqiu",
+      "lock": false,
+      "id": 24
+    },
+    {
+      "setKey": "EmblemOfSeveredFate",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 20,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 5.3
+        },
+        {
+          "key": "critDMG_",
+          "value": 11.7
+        },
+        {
+          "key": "atk",
+          "value": 60.0
+        },
+        {
+          "key": "eleMas",
+          "value": 16.0
+        }
+      ],
+      "location": "Lynette",
+      "lock": false,
+      "id": 25
+    },
+    {
+      "setKey": "EmblemOfSeveredFate",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 20,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 6.5
+        },
+        {
+          "key": "atk_",
+          "value": 4.7
+        },
+        {
+          "key": "critDMG_",
+          "value": 17.9
+        },
+        {
+          "key": "def",
+          "value": 67.0
+        }
+      ],
+      "location": "Lynette",
+      "lock": false,
+      "id": 26
+    },
+    {
+      "setKey": "EmblemOfSeveredFate",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 20,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 18.7
+        },
+        {
+          "key": "hp",
+          "value": 508.0
+        },
+        {
+          "key": "critRate_",
+          "value": 6.6
+        },
+        {
+          "key": "atk_",
+          "value": 4.7
+        }
+      ],
+      "location": "Xiangling",
+      "lock": false,
+      "id": 27
+    },
+    {
+      "setKey": "EmblemOfSeveredFate",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 20,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 17.9
+        },
+        {
+          "key": "enerRech_",
+          "value": 11.0
+        },
+        {
+          "key": "eleMas",
+          "value": 19.0
+        },
+        {
+          "key": "atk_",
+          "value": 8.7
+        }
+      ],
+      "location": "Xingqiu",
+      "lock": false,
+      "id": 28
+    },
+    {
+      "setKey": "EmblemOfSeveredFate",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "enerRech_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "eleMas",
+          "value": 61.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 15.5
+        },
+        {
+          "key": "atk_",
+          "value": 9.9
+        },
+        {
+          "key": "atk",
+          "value": 14.0
+        }
+      ],
+      "location": "Xingqiu",
+      "lock": false,
+      "id": 29
+    },
+    {
+      "setKey": "EmblemOfSeveredFate",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "def_",
+          "value": 6.6
+        },
+        {
+          "key": "critDMG_",
+          "value": 17.9
+        },
+        {
+          "key": "enerRech_",
+          "value": 15.5
+        },
+        {
+          "key": "critRate_",
+          "value": 3.1
+        }
+      ],
+      "location": "Lynette",
+      "lock": false,
+      "id": 30
+    },
+    {
+      "setKey": "EmblemOfSeveredFate",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "electro_dmg_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 11.7
+        },
+        {
+          "key": "critRate_",
+          "value": 7.8
+        },
+        {
+          "key": "hp",
+          "value": 209.0
+        },
+        {
+          "key": "atk",
+          "value": 49.0
+        }
+      ],
+      "location": "Fischl",
+      "lock": false,
+      "id": 31
+    },
+    {
+      "setKey": "EmblemOfSeveredFate",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 8.6
+        },
+        {
+          "key": "critDMG_",
+          "value": 12.4
+        },
+        {
+          "key": "atk",
+          "value": 53.0
+        },
+        {
+          "key": "eleMas",
+          "value": 16.0
+        }
+      ],
+      "location": "Lynette",
+      "lock": false,
+      "id": 32
+    },
+    {
+      "setKey": "EmblemOfSeveredFate",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "critDMG_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 6.5
+        },
+        {
+          "key": "critRate_",
+          "value": 18.7
+        },
+        {
+          "key": "atk",
+          "value": 16.0
+        },
+        {
+          "key": "def",
+          "value": 19.0
+        }
+      ],
+      "location": "Xingqiu",
+      "lock": false,
+      "id": 33
+    },
+    {
+      "setKey": "EmblemOfSeveredFate",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "critRate_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 16.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 14.2
+        },
+        {
+          "key": "eleMas",
+          "value": 56.0
+        },
+        {
+          "key": "atk_",
+          "value": 5.3
+        }
+      ],
+      "location": "Xiangling",
+      "lock": false,
+      "id": 34
+    },
+    {
+      "setKey": "EmblemOfSeveredFate",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "heal_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 15.2
+        },
+        {
+          "key": "critRate_",
+          "value": 3.5
+        },
+        {
+          "key": "critDMG_",
+          "value": 13.2
+        },
+        {
+          "key": "hp",
+          "value": 508.0
+        }
+      ],
+      "location": "Jean",
+      "lock": false,
+      "id": 35
+    },
+    {
+      "setKey": "ShimenawasReminiscence",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 20,
+      "substats": [
+        {
+          "key": "eleMas",
+          "value": 16.0
+        },
+        {
+          "key": "atk",
+          "value": 19.0
+        },
+        {
+          "key": "critRate_",
+          "value": 3.5
+        },
+        {
+          "key": "critDMG_",
+          "value": 31.9
+        }
+      ],
+      "location": "HuTao",
+      "lock": false,
+      "id": 36
+    },
+    {
+      "setKey": "ShimenawasReminiscence",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 20,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 17.9
+        },
+        {
+          "key": "critRate_",
+          "value": 6.2
+        },
+        {
+          "key": "def",
+          "value": 16.0
+        },
+        {
+          "key": "def_",
+          "value": 18.2
+        }
+      ],
+      "location": "HuTao",
+      "lock": false,
+      "id": 37
+    },
+    {
+      "setKey": "ShimenawasReminiscence",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 20,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 5.8
+        },
+        {
+          "key": "critDMG_",
+          "value": 13.2
+        },
+        {
+          "key": "def",
+          "value": 53.0
+        },
+        {
+          "key": "eleMas",
+          "value": 37.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 38
+    },
+    {
+      "setKey": "ShimenawasReminiscence",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 14.6
+        },
+        {
+          "key": "atk",
+          "value": 18.0
+        },
+        {
+          "key": "critRate_",
+          "value": 5.8
+        },
+        {
+          "key": "def_",
+          "value": 19.7
+        }
+      ],
+      "location": "Sucrose",
+      "lock": false,
+      "id": 39
+    },
+    {
+      "setKey": "ShimenawasReminiscence",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "eleMas",
+      "level": 20,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 10.5
+        },
+        {
+          "key": "hp_",
+          "value": 21.0
+        },
+        {
+          "key": "atk",
+          "value": 18.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 5.4
+        }
+      ],
+      "location": "HuTao",
+      "lock": false,
+      "id": 40
+    },
+    {
+      "setKey": "ShimenawasReminiscence",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 53.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 6.2
+        },
+        {
+          "key": "critRate_",
+          "value": 8.9
+        },
+        {
+          "key": "enerRech_",
+          "value": 6.5
+        }
+      ],
+      "location": "Qiqi",
+      "lock": false,
+      "id": 41
+    },
+    {
+      "setKey": "ShimenawasReminiscence",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "cryo_dmg_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 13.2
+        },
+        {
+          "key": "def",
+          "value": 60.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 17.5
+        },
+        {
+          "key": "atk_",
+          "value": 5.8
+        }
+      ],
+      "location": "KamisatoAyaka",
+      "lock": false,
+      "id": 42
+    },
+    {
+      "setKey": "ShimenawasReminiscence",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "anemo_dmg_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 19.4
+        },
+        {
+          "key": "atk_",
+          "value": 11.7
+        },
+        {
+          "key": "enerRech_",
+          "value": 11.0
+        },
+        {
+          "key": "critRate_",
+          "value": 6.6
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 43
+    },
+    {
+      "setKey": "ShimenawasReminiscence",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "critRate_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "def_",
+          "value": 7.3
+        },
+        {
+          "key": "atk_",
+          "value": 9.9
+        },
+        {
+          "key": "critDMG_",
+          "value": 21.0
+        },
+        {
+          "key": "hp_",
+          "value": 9.9
+        }
+      ],
+      "location": "HuTao",
+      "lock": false,
+      "id": 44
+    },
+    {
+      "setKey": "ShimenawasReminiscence",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "eleMas",
+      "level": 20,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 47.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 11.7
+        },
+        {
+          "key": "def",
+          "value": 42.0
+        },
+        {
+          "key": "atk_",
+          "value": 5.8
+        }
+      ],
+      "location": "RaidenShogun",
+      "lock": false,
+      "id": 45
+    },
+    {
+      "setKey": "HeartOfDepth",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 20,
+      "substats": [
+        {
+          "key": "def",
+          "value": 56.0
+        },
+        {
+          "key": "critRate_",
+          "value": 6.2
+        },
+        {
+          "key": "atk_",
+          "value": 5.3
+        },
+        {
+          "key": "hp",
+          "value": 448.0
+        }
+      ],
+      "location": "Tartaglia",
+      "lock": false,
+      "id": 46
+    },
+    {
+      "setKey": "HeartOfDepth",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 6.5
+        },
+        {
+          "key": "eleMas",
+          "value": 37.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 28.0
+        },
+        {
+          "key": "hp",
+          "value": 299.0
+        }
+      ],
+      "location": "Tartaglia",
+      "lock": false,
+      "id": 47
+    },
+    {
+      "setKey": "HeartOfDepth",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "hydro_dmg_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "def",
+          "value": 39.0
+        },
+        {
+          "key": "hp_",
+          "value": 9.3
+        },
+        {
+          "key": "eleMas",
+          "value": 23.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 14.2
+        }
+      ],
+      "location": "Furina",
+      "lock": false,
+      "id": 48
+    },
+    {
+      "setKey": "HeartOfDepth",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "eleMas",
+          "value": 63.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 4.5
+        },
+        {
+          "key": "critRate_",
+          "value": 8.9
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.8
+        }
+      ],
+      "location": "Qiqi",
+      "lock": false,
+      "id": 49
+    },
+    {
+      "setKey": "CrimsonWitchOfFlames",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 20,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 7.8
+        },
+        {
+          "key": "critRate_",
+          "value": 11.7
+        },
+        {
+          "key": "atk",
+          "value": 35.0
+        },
+        {
+          "key": "eleMas",
+          "value": 42.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 50
+    },
+    {
+      "setKey": "CrimsonWitchOfFlames",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 20,
+      "substats": [
+        {
+          "key": "def_",
+          "value": 5.8
+        },
+        {
+          "key": "critRate_",
+          "value": 13.6
+        },
+        {
+          "key": "atk_",
+          "value": 4.7
+        },
+        {
+          "key": "critDMG_",
+          "value": 12.4
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 51
+    },
+    {
+      "setKey": "CrimsonWitchOfFlames",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "def_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 21.0
+        },
+        {
+          "key": "critRate_",
+          "value": 3.5
+        },
+        {
+          "key": "def",
+          "value": 58.0
+        },
+        {
+          "key": "atk_",
+          "value": 9.3
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 52
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 13.2
+        },
+        {
+          "key": "enerRech_",
+          "value": 6.5
+        },
+        {
+          "key": "critDMG_",
+          "value": 11.7
+        },
+        {
+          "key": "hp",
+          "value": 239.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 53
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "pyro_dmg_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 28.7
+        },
+        {
+          "key": "def_",
+          "value": 13.9
+        },
+        {
+          "key": "def",
+          "value": 16.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 4.5
+        }
+      ],
+      "location": "Xiangling",
+      "lock": false,
+      "id": 54
+    },
+    {
+      "setKey": "ViridescentVenerer",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 20,
+      "substats": [
+        {
+          "key": "def_",
+          "value": 12.4
+        },
+        {
+          "key": "critRate_",
+          "value": 9.7
+        },
+        {
+          "key": "eleMas",
+          "value": 40.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 11.7
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 55
+    },
+    {
+      "setKey": "ViridescentVenerer",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 20,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 9.7
+        },
+        {
+          "key": "def",
+          "value": 21.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 12.4
+        },
+        {
+          "key": "atk_",
+          "value": 10.5
+        }
+      ],
+      "location": "Qiqi",
+      "lock": false,
+      "id": 56
+    },
+    {
+      "setKey": "ViridescentVenerer",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 20,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 4.7
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.8
+        },
+        {
+          "key": "eleMas",
+          "value": 51.0
+        },
+        {
+          "key": "critRate_",
+          "value": 10.5
+        }
+      ],
+      "location": "Sucrose",
+      "lock": false,
+      "id": 57
+    },
+    {
+      "setKey": "ViridescentVenerer",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 20,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 7.8
+        },
+        {
+          "key": "enerRech_",
+          "value": 16.2
+        },
+        {
+          "key": "critRate_",
+          "value": 9.7
+        },
+        {
+          "key": "atk_",
+          "value": 4.7
+        }
+      ],
+      "location": "Jean",
+      "lock": false,
+      "id": 58
+    },
+    {
+      "setKey": "ViridescentVenerer",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 20,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 5.3
+        },
+        {
+          "key": "def",
+          "value": 35.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 16.2
+        },
+        {
+          "key": "critRate_",
+          "value": 9.3
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 59
+    },
+    {
+      "setKey": "ViridescentVenerer",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 20,
+      "substats": [
+        {
+          "key": "hp",
+          "value": 807.0
+        },
+        {
+          "key": "critRate_",
+          "value": 3.1
+        },
+        {
+          "key": "atk_",
+          "value": 10.5
+        },
+        {
+          "key": "critDMG_",
+          "value": 22.5
+        }
+      ],
+      "location": "Qiqi",
+      "lock": false,
+      "id": 60
+    },
+    {
+      "setKey": "ViridescentVenerer",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 20,
+      "substats": [
+        {
+          "key": "hp",
+          "value": 269.0
+        },
+        {
+          "key": "critRate_",
+          "value": 10.1
+        },
+        {
+          "key": "eleMas",
+          "value": 23.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 23.3
+        }
+      ],
+      "location": "Sucrose",
+      "lock": false,
+      "id": 61
+    },
+    {
+      "setKey": "ViridescentVenerer",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 20,
+      "substats": [
+        {
+          "key": "hp",
+          "value": 269.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 13.2
+        },
+        {
+          "key": "atk_",
+          "value": 10.5
+        },
+        {
+          "key": "enerRech_",
+          "value": 14.9
+        }
+      ],
+      "location": "Jean",
+      "lock": false,
+      "id": 62
+    },
+    {
+      "setKey": "ViridescentVenerer",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 20,
+      "substats": [
+        {
+          "key": "def",
+          "value": 37.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 19.4
+        },
+        {
+          "key": "eleMas",
+          "value": 21.0
+        },
+        {
+          "key": "critRate_",
+          "value": 7.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 63
+    },
+    {
+      "setKey": "ViridescentVenerer",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "hp",
+          "value": 807.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 21.0
+        },
+        {
+          "key": "critRate_",
+          "value": 6.2
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.2
+        }
+      ],
+      "location": "Jean",
+      "lock": false,
+      "id": 64
+    },
+    {
+      "setKey": "ViridescentVenerer",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "hp",
+          "value": 747.0
+        },
+        {
+          "key": "def_",
+          "value": 12.4
+        },
+        {
+          "key": "eleMas",
+          "value": 61.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 4.5
+        }
+      ],
+      "location": "Traveler",
+      "lock": false,
+      "id": 65
+    },
+    {
+      "setKey": "ViridescentVenerer",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14.8
+        },
+        {
+          "key": "eleMas",
+          "value": 56.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 11.7
+        },
+        {
+          "key": "def",
+          "value": 35.0
+        }
+      ],
+      "location": "Jean",
+      "lock": false,
+      "id": 66
+    },
+    {
+      "setKey": "ViridescentVenerer",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "anemo_dmg_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "eleMas",
+          "value": 61.0
+        },
+        {
+          "key": "critRate_",
+          "value": 3.9
+        },
+        {
+          "key": "critDMG_",
+          "value": 28.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 4.5
+        }
+      ],
+      "location": "Sucrose",
+      "lock": false,
+      "id": 67
+    },
+    {
+      "setKey": "ViridescentVenerer",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "hydro_dmg_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 6.2
+        },
+        {
+          "key": "enerRech_",
+          "value": 22.7
+        },
+        {
+          "key": "eleMas",
+          "value": 16.0
+        },
+        {
+          "key": "def",
+          "value": 21.0
+        }
+      ],
+      "location": "Xingqiu",
+      "lock": false,
+      "id": 68
+    },
+    {
+      "setKey": "ViridescentVenerer",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "eleMas",
+      "level": 20,
+      "substats": [
+        {
+          "key": "def",
+          "value": 63.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 6.5
+        },
+        {
+          "key": "critRate_",
+          "value": 9.7
+        },
+        {
+          "key": "atk_",
+          "value": 5.8
+        }
+      ],
+      "location": "Sucrose",
+      "lock": false,
+      "id": 69
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 20,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 10.9
+        },
+        {
+          "key": "eleMas",
+          "value": 37.0
+        },
+        {
+          "key": "critRate_",
+          "value": 10.1
+        },
+        {
+          "key": "hp_",
+          "value": 4.1
+        }
+      ],
+      "location": "Noelle",
+      "lock": false,
+      "id": 70
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 20,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 11.1
+        },
+        {
+          "key": "critRate_",
+          "value": 3.1
+        },
+        {
+          "key": "critDMG_",
+          "value": 11.7
+        },
+        {
+          "key": "hp_",
+          "value": 14.6
+        }
+      ],
+      "location": "Kirara",
+      "lock": false,
+      "id": 71
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 18.0
+        },
+        {
+          "key": "critRate_",
+          "value": 3.1
+        },
+        {
+          "key": "critDMG_",
+          "value": 28.8
+        },
+        {
+          "key": "def_",
+          "value": 13.1
+        }
+      ],
+      "location": "Neuvillette",
+      "lock": false,
+      "id": 72
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "pyro_dmg_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 10.9
+        },
+        {
+          "key": "eleMas",
+          "value": 37.0
+        },
+        {
+          "key": "hp_",
+          "value": 9.3
+        },
+        {
+          "key": "critRate_",
+          "value": 6.2
+        }
+      ],
+      "location": "HuTao",
+      "lock": false,
+      "id": 73
+    },
+    {
+      "setKey": "MaidenBeloved",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 20,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 16.9
+        },
+        {
+          "key": "critRate_",
+          "value": 3.5
+        },
+        {
+          "key": "atk",
+          "value": 64.0
+        },
+        {
+          "key": "hp_",
+          "value": 5.3
+        }
+      ],
+      "location": "Bennett",
+      "lock": false,
+      "id": 74
+    },
+    {
+      "setKey": "MaidenBeloved",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "anemo_dmg_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 15.7
+        },
+        {
+          "key": "critRate_",
+          "value": 2.7
+        },
+        {
+          "key": "atk",
+          "value": 19.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 16.2
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 75
+    },
+    {
+      "setKey": "BlizzardStrayer",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 20,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 6.2
+        },
+        {
+          "key": "enerRech_",
+          "value": 10.4
+        },
+        {
+          "key": "atk_",
+          "value": 15.7
+        },
+        {
+          "key": "critRate_",
+          "value": 7.0
+        }
+      ],
+      "location": "KamisatoAyaka",
+      "lock": false,
+      "id": 76
+    },
+    {
+      "setKey": "BlizzardStrayer",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 20,
+      "substats": [
+        {
+          "key": "eleMas",
+          "value": 42.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 13.2
+        },
+        {
+          "key": "enerRech_",
+          "value": 17.5
+        },
+        {
+          "key": "critRate_",
+          "value": 6.6
+        }
+      ],
+      "location": "KamisatoAyaka",
+      "lock": false,
+      "id": 77
+    },
+    {
+      "setKey": "BlizzardStrayer",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "eleMas",
+          "value": 23.0
+        },
+        {
+          "key": "critRate_",
+          "value": 3.1
+        },
+        {
+          "key": "def",
+          "value": 39.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 27.2
+        }
+      ],
+      "location": "KamisatoAyaka",
+      "lock": false,
+      "id": 78
+    },
+    {
+      "setKey": "BlizzardStrayer",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "pyro_dmg_",
+      "level": 20,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 70.0
+        },
+        {
+          "key": "atk_",
+          "value": 4.1
+        },
+        {
+          "key": "eleMas",
+          "value": 21.0
+        },
+        {
+          "key": "critRate_",
+          "value": 6.6
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 79
+    },
+    {
+      "setKey": "ShimenawasReminiscence",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "critDMG_",
+      "level": 18,
+      "substats": [
+        {
+          "key": "eleMas",
+          "value": 16.0
+        },
+        {
+          "key": "atk_",
+          "value": 9.9
+        },
+        {
+          "key": "critRate_",
+          "value": 2.7
+        },
+        {
+          "key": "hp",
+          "value": 807.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 80
+    },
+    {
+      "setKey": "EmblemOfSeveredFate",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "level": 17,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 17.1
+        },
+        {
+          "key": "critRate_",
+          "value": 5.8
+        },
+        {
+          "key": "eleMas",
+          "value": 21.0
+        },
+        {
+          "key": "def_",
+          "value": 11.7
+        }
+      ],
+      "location": "Bennett",
+      "lock": false,
+      "id": 81
+    },
+    {
+      "setKey": "GoldenTroupe",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 16,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 5.2
+        },
+        {
+          "key": "def_",
+          "value": 12.4
+        },
+        {
+          "key": "eleMas",
+          "value": 42.0
+        },
+        {
+          "key": "critRate_",
+          "value": 7.0
+        }
+      ],
+      "location": "Furina",
+      "lock": false,
+      "id": 82
+    },
+    {
+      "setKey": "GoldenTroupe",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 16,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 6.6
+        },
+        {
+          "key": "enerRech_",
+          "value": 16.8
+        },
+        {
+          "key": "def_",
+          "value": 5.1
+        },
+        {
+          "key": "hp",
+          "value": 538.0
+        }
+      ],
+      "location": "Fischl",
+      "lock": false,
+      "id": 83
+    },
+    {
+      "setKey": "GildedDreams",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "anemo_dmg_",
+      "level": 16,
+      "substats": [
+        {
+          "key": "eleMas",
+          "value": 21.0
+        },
+        {
+          "key": "def_",
+          "value": 17.5
+        },
+        {
+          "key": "critDMG_",
+          "value": 18.7
+        },
+        {
+          "key": "hp_",
+          "value": 5.3
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 84
+    },
+    {
+      "setKey": "EmblemOfSeveredFate",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 16,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 10.4
+        },
+        {
+          "key": "hp",
+          "value": 478.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 14.8
+        },
+        {
+          "key": "eleMas",
+          "value": 16.0
+        }
+      ],
+      "location": "Traveler",
+      "lock": false,
+      "id": 85
+    },
+    {
+      "setKey": "ShimenawasReminiscence",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "def_",
+      "level": 16,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 9.3
+        },
+        {
+          "key": "hp",
+          "value": 538.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 12.4
+        },
+        {
+          "key": "critRate_",
+          "value": 3.9
+        }
+      ],
+      "location": "Noelle",
+      "lock": false,
+      "id": 86
+    },
+    {
+      "setKey": "HeartOfDepth",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 16,
+      "substats": [
+        {
+          "key": "eleMas",
+          "value": 40.0
+        },
+        {
+          "key": "hp",
+          "value": 239.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 19.4
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.0
+        }
+      ],
+      "location": "Bennett",
+      "lock": false,
+      "id": 87
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 16,
+      "substats": [
+        {
+          "key": "def_",
+          "value": 16.8
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "critRate_",
+          "value": 10.5
+        },
+        {
+          "key": "critDMG_",
+          "value": 6.2
+        }
+      ],
+      "location": "Kirara",
+      "lock": false,
+      "id": 88
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 16,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 53.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.8
+        },
+        {
+          "key": "critRate_",
+          "value": 7.0
+        },
+        {
+          "key": "def_",
+          "value": 5.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 89
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 16,
+      "substats": [
+        {
+          "key": "def",
+          "value": 16.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 5.4
+        },
+        {
+          "key": "critRate_",
+          "value": 6.2
+        },
+        {
+          "key": "enerRech_",
+          "value": 15.5
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 90
+    },
+    {
+      "setKey": "EmblemOfSeveredFate",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 13,
+      "substats": [
+        {
+          "key": "hp",
+          "value": 478.0
+        },
+        {
+          "key": "eleMas",
+          "value": 47.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 5.4
+        },
+        {
+          "key": "critRate_",
+          "value": 3.9
+        }
+      ],
+      "location": "Nilou",
+      "lock": false,
+      "id": 91
+    },
+    {
+      "setKey": "MaidenBeloved",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "level": 13,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 35.0
+        },
+        {
+          "key": "def",
+          "value": 46.0
+        },
+        {
+          "key": "hp",
+          "value": 209.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 11.0
+        }
+      ],
+      "location": "Bennett",
+      "lock": false,
+      "id": 92
+    },
+    {
+      "setKey": "GoldenTroupe",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "level": 12,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 33.0
+        },
+        {
+          "key": "eleMas",
+          "value": 63.0
+        },
+        {
+          "key": "atk_",
+          "value": 4.7
+        },
+        {
+          "key": "critRate_",
+          "value": 3.9
+        }
+      ],
+      "location": "Kirara",
+      "lock": false,
+      "id": 93
+    },
+    {
+      "setKey": "EmblemOfSeveredFate",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 12,
+      "substats": [
+        {
+          "key": "def",
+          "value": 42.0
+        },
+        {
+          "key": "eleMas",
+          "value": 37.0
+        },
+        {
+          "key": "hp",
+          "value": 209.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.8
+        }
+      ],
+      "location": "Xiangling",
+      "lock": false,
+      "id": 94
+    },
+    {
+      "setKey": "EmblemOfSeveredFate",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "level": 12,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 31.0
+        },
+        {
+          "key": "eleMas",
+          "value": 23.0
+        },
+        {
+          "key": "atk_",
+          "value": 10.5
+        },
+        {
+          "key": "enerRech_",
+          "value": 11.0
+        }
+      ],
+      "location": "Bennett",
+      "lock": false,
+      "id": 95
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "level": 12,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 3.5
+        },
+        {
+          "key": "atk_",
+          "value": 4.7
+        },
+        {
+          "key": "critDMG_",
+          "value": 15.5
+        },
+        {
+          "key": "def_",
+          "value": 13.9
+        }
+      ],
+      "location": "Kirara",
+      "lock": false,
+      "id": 96
+    },
+    {
+      "setKey": "BlizzardStrayer",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "level": 12,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 3.9
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.0
+        },
+        {
+          "key": "atk_",
+          "value": 11.1
+        },
+        {
+          "key": "def",
+          "value": 39.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 97
+    },
+    {
+      "setKey": "BlizzardStrayer",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "critRate_",
+      "level": 12,
+      "substats": [
+        {
+          "key": "hp_",
+          "value": 9.3
+        },
+        {
+          "key": "atk_",
+          "value": 4.7
+        },
+        {
+          "key": "atk",
+          "value": 16.0
+        },
+        {
+          "key": "eleMas",
+          "value": 40.0
+        }
+      ],
+      "location": "KamisatoAyaka",
+      "lock": false,
+      "id": 98
+    },
+    {
+      "setKey": "ShimenawasReminiscence",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 8,
+      "substats": [
+        {
+          "key": "def_",
+          "value": 10.9
+        },
+        {
+          "key": "eleMas",
+          "value": 21.0
+        },
+        {
+          "key": "hp",
+          "value": 448.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 99
+    },
+    {
+      "setKey": "ViridescentVenerer",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "eleMas",
+      "level": 8,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 5.2
+        },
+        {
+          "key": "critDMG_",
+          "value": 6.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.3
+        },
+        {
+          "key": "atk",
+          "value": 39.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 100
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "geo_dmg_",
+      "level": 8,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 29.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.8
+        },
+        {
+          "key": "def",
+          "value": 21.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 9.7
+        }
+      ],
+      "location": "Noelle",
+      "lock": false,
+      "id": 101
+    },
+    {
+      "setKey": "MarechausseeHunter",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "eleMas",
+      "level": 6,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 3.9
+        },
+        {
+          "key": "critDMG_",
+          "value": 6.2
+        },
+        {
+          "key": "hp",
+          "value": 299.0
+        },
+        {
+          "key": "def",
+          "value": 21.0
+        }
+      ],
+      "location": "RaidenShogun",
+      "lock": false,
+      "id": 102
+    },
+    {
+      "setKey": "HeartOfDepth",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 6,
+      "substats": [
+        {
+          "key": "hp_",
+          "value": 5.3
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.8
+        },
+        {
+          "key": "atk",
+          "value": 14.0
+        },
+        {
+          "key": "hp",
+          "value": 269.0
+        }
+      ],
+      "location": "Nilou",
+      "lock": false,
+      "id": 103
+    },
+    {
+      "setKey": "CrimsonWitchOfFlames",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 6,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 7.8
+        },
+        {
+          "key": "def",
+          "value": 16.0
+        },
+        {
+          "key": "hp_",
+          "value": 4.1
+        },
+        {
+          "key": "hp",
+          "value": 209.0
+        }
+      ],
+      "location": "Noelle",
+      "lock": false,
+      "id": 104
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 6,
+      "substats": [
+        {
+          "key": "def",
+          "value": 39.0
+        },
+        {
+          "key": "def_",
+          "value": 5.1
+        },
+        {
+          "key": "critRate_",
+          "value": 3.1
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 105
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 6,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 7.0
+        },
+        {
+          "key": "def_",
+          "value": 5.8
+        },
+        {
+          "key": "critRate_",
+          "value": 3.9
+        },
+        {
+          "key": "def",
+          "value": 16.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 106
+    },
+    {
+      "setKey": "DeepwoodMemories",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 5,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 6.2
+        },
+        {
+          "key": "enerRech_",
+          "value": 4.5
+        },
+        {
+          "key": "critRate_",
+          "value": 3.5
+        },
+        {
+          "key": "def",
+          "value": 19.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 107
+    },
+    {
+      "setKey": "HeartOfDepth",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 5,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 4.5
+        },
+        {
+          "key": "critRate_",
+          "value": 3.9
+        },
+        {
+          "key": "def",
+          "value": 23.0
+        },
+        {
+          "key": "eleMas",
+          "value": 21.0
+        }
+      ],
+      "location": "Tartaglia",
+      "lock": false,
+      "id": 108
+    },
+    {
+      "setKey": "GoldenTroupe",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "dendro_dmg_",
+      "level": 4,
+      "substats": [
+        {
+          "key": "def",
+          "value": 23.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 6.2
+        },
+        {
+          "key": "critRate_",
+          "value": 3.9
+        },
+        {
+          "key": "atk",
+          "value": 14.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 109
+    },
+    {
+      "setKey": "MarechausseeHunter",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "eleMas",
+      "level": 4,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 5.3
+        },
+        {
+          "key": "critDMG_",
+          "value": 6.2
+        },
+        {
+          "key": "hp",
+          "value": 209.0
+        },
+        {
+          "key": "atk",
+          "value": 14.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 110
+    },
+    {
+      "setKey": "GildedDreams",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 4,
+      "substats": [
+        {
+          "key": "eleMas",
+          "value": 19.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 6.5
+        },
+        {
+          "key": "critDMG_",
+          "value": 5.4
+        },
+        {
+          "key": "def",
+          "value": 21.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 111
+    },
+    {
+      "setKey": "GildedDreams",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 4,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 5.2
+        },
+        {
+          "key": "eleMas",
+          "value": 16.0
+        },
+        {
+          "key": "critRate_",
+          "value": 3.9
+        },
+        {
+          "key": "def",
+          "value": 16.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 112
+    },
+    {
+      "setKey": "DeepwoodMemories",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 4,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 6.5
+        },
+        {
+          "key": "critRate_",
+          "value": 2.7
+        },
+        {
+          "key": "def_",
+          "value": 5.1
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.0
+        }
+      ],
+      "location": "Qiqi",
+      "lock": false,
+      "id": 113
+    },
+    {
+      "setKey": "EmblemOfSeveredFate",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 4,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 6.2
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.2
+        },
+        {
+          "key": "atk",
+          "value": 16.0
+        },
+        {
+          "key": "eleMas",
+          "value": 19.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 114
+    },
+    {
+      "setKey": "ShimenawasReminiscence",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 4,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 4.1
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.8
+        },
+        {
+          "key": "critDMG_",
+          "value": 6.2
+        },
+        {
+          "key": "atk",
+          "value": 16.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 115
+    },
+    {
+      "setKey": "ShimenawasReminiscence",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "dendro_dmg_",
+      "level": 4,
+      "substats": [
+        {
+          "key": "def_",
+          "value": 6.6
+        },
+        {
+          "key": "critDMG_",
+          "value": 6.2
+        },
+        {
+          "key": "eleMas",
+          "value": 23.0
+        },
+        {
+          "key": "atk_",
+          "value": 5.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 116
+    },
+    {
+      "setKey": "ShimenawasReminiscence",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "geo_dmg_",
+      "level": 4,
+      "substats": [
+        {
+          "key": "def",
+          "value": 21.0
+        },
+        {
+          "key": "def_",
+          "value": 5.1
+        },
+        {
+          "key": "hp",
+          "value": 209.0
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 117
+    },
+    {
+      "setKey": "HeartOfDepth",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "level": 4,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 16.0
+        },
+        {
+          "key": "atk_",
+          "value": 5.8
+        },
+        {
+          "key": "eleMas",
+          "value": 21.0
+        },
+        {
+          "key": "def",
+          "value": 16.0
+        }
+      ],
+      "location": "Nilou",
+      "lock": false,
+      "id": 118
+    },
+    {
+      "setKey": "HeartOfDepth",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "critDMG_",
+      "level": 4,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 4.5
+        },
+        {
+          "key": "hp",
+          "value": 209.0
+        },
+        {
+          "key": "eleMas",
+          "value": 19.0
+        },
+        {
+          "key": "def",
+          "value": 16.0
+        }
+      ],
+      "location": "Tartaglia",
+      "lock": false,
+      "id": 119
+    },
+    {
+      "setKey": "CrimsonWitchOfFlames",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 4,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 3.9
+        },
+        {
+          "key": "hp_",
+          "value": 4.7
+        },
+        {
+          "key": "eleMas",
+          "value": 40.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.2
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 120
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 4,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 5.8
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.8
+        },
+        {
+          "key": "hp",
+          "value": 299.0
+        },
+        {
+          "key": "eleMas",
+          "value": 19.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 121
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 4,
+      "substats": [
+        {
+          "key": "eleMas",
+          "value": 19.0
+        },
+        {
+          "key": "atk_",
+          "value": 5.8
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.8
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 122
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "level": 4,
+      "substats": [
+        {
+          "key": "def",
+          "value": 16.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 6.5
+        },
+        {
+          "key": "atk_",
+          "value": 5.3
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 123
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 4,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 3.5
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.8
+        },
+        {
+          "key": "atk",
+          "value": 19.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 124
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "critDMG_",
+      "level": 4,
+      "substats": [
+        {
+          "key": "def",
+          "value": 16.0
+        },
+        {
+          "key": "critRate_",
+          "value": 3.9
+        },
+        {
+          "key": "eleMas",
+          "value": 21.0
+        },
+        {
+          "key": "hp",
+          "value": 269.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 125
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "level": 4,
+      "substats": [
+        {
+          "key": "hp",
+          "value": 209.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.8
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.2
+        },
+        {
+          "key": "atk_",
+          "value": 5.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 126
+    },
+    {
+      "setKey": "BlizzardStrayer",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 4,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 4.5
+        },
+        {
+          "key": "atk",
+          "value": 14.0
+        },
+        {
+          "key": "critRate_",
+          "value": 3.9
+        },
+        {
+          "key": "eleMas",
+          "value": 21.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 127
+    },
+    {
+      "setKey": "BlizzardStrayer",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "geo_dmg_",
+      "level": 4,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 3.9
+        },
+        {
+          "key": "atk",
+          "value": 18.0
+        },
+        {
+          "key": "atk_",
+          "value": 5.3
+        },
+        {
+          "key": "hp_",
+          "value": 4.1
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 128
+    },
+    {
+      "setKey": "BlizzardStrayer",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "anemo_dmg_",
+      "level": 4,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 5.4
+        },
+        {
+          "key": "enerRech_",
+          "value": 6.5
+        },
+        {
+          "key": "eleMas",
+          "value": 23.0
+        },
+        {
+          "key": "hp_",
+          "value": 5.3
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 129
+    },
+    {
+      "setKey": "BlizzardStrayer",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "geo_dmg_",
+      "level": 4,
+      "substats": [
+        {
+          "key": "def",
+          "value": 23.0
+        },
+        {
+          "key": "def_",
+          "value": 6.6
+        },
+        {
+          "key": "atk_",
+          "value": 4.7
+        },
+        {
+          "key": "critRate_",
+          "value": 2.7
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 130
+    },
+    {
+      "setKey": "NighttimeWhispersInTheEchoingWoods",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def",
+          "value": 19.0
+        },
+        {
+          "key": "def_",
+          "value": 5.8
+        },
+        {
+          "key": "enerRech_",
+          "value": 6.5
+        },
+        {
+          "key": "atk_",
+          "value": 4.1
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 131
+    },
+    {
+      "setKey": "NighttimeWhispersInTheEchoingWoods",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 4.1
+        },
+        {
+          "key": "eleMas",
+          "value": 16.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 6.2
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 132
+    },
+    {
+      "setKey": "NighttimeWhispersInTheEchoingWoods",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def",
+          "value": 19.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 6.2
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 133
+    },
+    {
+      "setKey": "NighttimeWhispersInTheEchoingWoods",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp",
+          "value": 209.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 6.5
+        },
+        {
+          "key": "critDMG_",
+          "value": 6.2
+        },
+        {
+          "key": "critRate_",
+          "value": 3.1
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 134
+    },
+    {
+      "setKey": "NighttimeWhispersInTheEchoingWoods",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "pyro_dmg_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 3.5
+        },
+        {
+          "key": "enerRech_",
+          "value": 6.5
+        },
+        {
+          "key": "def",
+          "value": 16.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 135
+    },
+    {
+      "setKey": "NighttimeWhispersInTheEchoingWoods",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 16.0
+        },
+        {
+          "key": "eleMas",
+          "value": 19.0
+        },
+        {
+          "key": "critRate_",
+          "value": 3.5
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 136
+    },
+    {
+      "setKey": "NighttimeWhispersInTheEchoingWoods",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "def_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 6.2
+        },
+        {
+          "key": "enerRech_",
+          "value": 4.5
+        },
+        {
+          "key": "hp",
+          "value": 269.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 137
+    },
+    {
+      "setKey": "SongOfDaysPast",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 19.0
+        },
+        {
+          "key": "eleMas",
+          "value": 19.0
+        },
+        {
+          "key": "hp_",
+          "value": 5.3
+        },
+        {
+          "key": "def_",
+          "value": 5.1
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 138
+    },
+    {
+      "setKey": "SongOfDaysPast",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 3.1
+        },
+        {
+          "key": "atk_",
+          "value": 5.8
+        },
+        {
+          "key": "enerRech_",
+          "value": 6.5
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 139
+    },
+    {
+      "setKey": "SongOfDaysPast",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 19.0
+        },
+        {
+          "key": "critRate_",
+          "value": 3.5
+        },
+        {
+          "key": "def",
+          "value": 16.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 140
+    },
+    {
+      "setKey": "SongOfDaysPast",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def_",
+          "value": 7.3
+        },
+        {
+          "key": "enerRech_",
+          "value": 6.5
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.0
+        },
+        {
+          "key": "atk_",
+          "value": 4.7
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 141
+    },
+    {
+      "setKey": "SongOfDaysPast",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "eleMas",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp",
+          "value": 239.0
+        },
+        {
+          "key": "def_",
+          "value": 5.1
+        },
+        {
+          "key": "atk",
+          "value": 16.0
+        },
+        {
+          "key": "def",
+          "value": 16.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 142
+    },
+    {
+      "setKey": "SongOfDaysPast",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "enerRech_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 4.7
+        },
+        {
+          "key": "hp",
+          "value": 239.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 143
+    },
+    {
+      "setKey": "SongOfDaysPast",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 16.0
+        },
+        {
+          "key": "eleMas",
+          "value": 16.0
+        },
+        {
+          "key": "def",
+          "value": 16.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 144
+    },
+    {
+      "setKey": "SongOfDaysPast",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "cryo_dmg_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 5.3
+        },
+        {
+          "key": "critRate_",
+          "value": 3.5
+        },
+        {
+          "key": "def_",
+          "value": 6.6
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 145
+    },
+    {
+      "setKey": "SongOfDaysPast",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "def_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 2.7
+        },
+        {
+          "key": "atk_",
+          "value": 4.1
+        },
+        {
+          "key": "hp_",
+          "value": 4.1
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 146
+    },
+    {
+      "setKey": "GoldenTroupe",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp",
+          "value": 299.0
+        },
+        {
+          "key": "atk_",
+          "value": 4.1
+        },
+        {
+          "key": "critRate_",
+          "value": 3.9
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 147
+    },
+    {
+      "setKey": "GoldenTroupe",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 4.7
+        },
+        {
+          "key": "eleMas",
+          "value": 19.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 6.5
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 148
+    },
+    {
+      "setKey": "GoldenTroupe",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "eleMas",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp_",
+          "value": 4.7
+        },
+        {
+          "key": "atk_",
+          "value": 5.3
+        },
+        {
+          "key": "atk",
+          "value": 19.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 149
+    },
+    {
+      "setKey": "GoldenTroupe",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "electro_dmg_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 7.0
+        },
+        {
+          "key": "hp",
+          "value": 269.0
+        },
+        {
+          "key": "def_",
+          "value": 7.3
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 150
+    },
+    {
+      "setKey": "MarechausseeHunter",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 19.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 6.2
+        },
+        {
+          "key": "def",
+          "value": 16.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 151
+    },
+    {
+      "setKey": "ShimenawasReminiscence",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "eleMas",
+          "value": 19.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 4.5
+        },
+        {
+          "key": "def",
+          "value": 16.0
+        },
+        {
+          "key": "hp_",
+          "value": 4.1
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 152
+    },
+    {
+      "setKey": "ShimenawasReminiscence",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp_",
+          "value": 5.3
+        },
+        {
+          "key": "atk_",
+          "value": 5.3
+        },
+        {
+          "key": "def",
+          "value": 16.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 153
+    },
+    {
+      "setKey": "ShimenawasReminiscence",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp",
+          "value": 209.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.8
+        },
+        {
+          "key": "def",
+          "value": 16.0
+        },
+        {
+          "key": "hp_",
+          "value": 5.3
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 154
+    },
+    {
+      "setKey": "ShimenawasReminiscence",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp_",
+          "value": 4.7
+        },
+        {
+          "key": "def_",
+          "value": 5.8
+        },
+        {
+          "key": "critRate_",
+          "value": 3.1
+        },
+        {
+          "key": "atk_",
+          "value": 4.1
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 155
+    },
+    {
+      "setKey": "ShimenawasReminiscence",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 4.1
+        },
+        {
+          "key": "def",
+          "value": 19.0
+        },
+        {
+          "key": "eleMas",
+          "value": 21.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 156
+    },
+    {
+      "setKey": "ShimenawasReminiscence",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp",
+          "value": 239.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 6.5
+        },
+        {
+          "key": "def_",
+          "value": 5.1
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 157
+    },
+    {
+      "setKey": "ShimenawasReminiscence",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def_",
+          "value": 5.1
+        },
+        {
+          "key": "hp_",
+          "value": 4.1
+        },
+        {
+          "key": "hp",
+          "value": 239.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 158
+    },
+    {
+      "setKey": "ShimenawasReminiscence",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "eleMas",
+          "value": 16.0
+        },
+        {
+          "key": "atk",
+          "value": 19.0
+        },
+        {
+          "key": "hp",
+          "value": 299.0
+        },
+        {
+          "key": "def_",
+          "value": 5.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 159
+    },
+    {
+      "setKey": "ShimenawasReminiscence",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "dendro_dmg_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 5.2
+        },
+        {
+          "key": "eleMas",
+          "value": 23.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 160
+    },
+    {
+      "setKey": "ShimenawasReminiscence",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "electro_dmg_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 3.9
+        },
+        {
+          "key": "critDMG_",
+          "value": 6.2
+        },
+        {
+          "key": "eleMas",
+          "value": 19.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 161
+    },
+    {
+      "setKey": "ShimenawasReminiscence",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "eleMas",
+      "level": 0,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 3.5
+        },
+        {
+          "key": "atk",
+          "value": 14.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 4.5
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 162
+    },
+    {
+      "setKey": "HeartOfDepth",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def",
+          "value": 19.0
+        },
+        {
+          "key": "hp_",
+          "value": 4.1
+        },
+        {
+          "key": "critDMG_",
+          "value": 6.2
+        },
+        {
+          "key": "atk_",
+          "value": 4.7
+        }
+      ],
+      "location": "Nilou",
+      "lock": false,
+      "id": 163
+    },
+    {
+      "setKey": "HeartOfDepth",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 4.5
+        },
+        {
+          "key": "hp_",
+          "value": 4.7
+        },
+        {
+          "key": "eleMas",
+          "value": 19.0
+        }
+      ],
+      "location": "Nilou",
+      "lock": false,
+      "id": 164
+    },
+    {
+      "setKey": "CrimsonWitchOfFlames",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def",
+          "value": 23.0
+        },
+        {
+          "key": "eleMas",
+          "value": 23.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 6.2
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 165
+    },
+    {
+      "setKey": "CrimsonWitchOfFlames",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "critRate_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp",
+          "value": 269.0
+        },
+        {
+          "key": "eleMas",
+          "value": 16.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.8
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.2
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 166
+    },
+    {
+      "setKey": "CrimsonWitchOfFlames",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "critDMG_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 19.0
+        },
+        {
+          "key": "atk_",
+          "value": 5.8
+        },
+        {
+          "key": "eleMas",
+          "value": 23.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 167
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 6.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.3
+        },
+        {
+          "key": "atk_",
+          "value": 4.7
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 168
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 16.0
+        },
+        {
+          "key": "atk_",
+          "value": 4.1
+        },
+        {
+          "key": "hp_",
+          "value": 5.3
+        },
+        {
+          "key": "enerRech_",
+          "value": 6.5
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 169
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 16.0
+        },
+        {
+          "key": "atk_",
+          "value": 5.3
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.2
+        },
+        {
+          "key": "critRate_",
+          "value": 3.1
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 170
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def_",
+          "value": 7.3
+        },
+        {
+          "key": "atk",
+          "value": 16.0
+        },
+        {
+          "key": "critRate_",
+          "value": 2.7
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 171
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "eleMas",
+          "value": 19.0
+        },
+        {
+          "key": "atk_",
+          "value": 5.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 172
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "atk",
+          "value": 14.0
+        },
+        {
+          "key": "def_",
+          "value": 7.3
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 173
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 6.5
+        },
+        {
+          "key": "atk",
+          "value": 16.0
+        },
+        {
+          "key": "atk_",
+          "value": 4.1
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 174
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 18.0
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "enerRech_",
+          "value": 4.5
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 175
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 18.0
+        },
+        {
+          "key": "hp_",
+          "value": 4.7
+        },
+        {
+          "key": "def",
+          "value": 19.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 176
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def",
+          "value": 23.0
+        },
+        {
+          "key": "eleMas",
+          "value": 16.0
+        },
+        {
+          "key": "atk_",
+          "value": 4.7
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 177
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 18.0
+        },
+        {
+          "key": "def_",
+          "value": 5.1
+        },
+        {
+          "key": "def",
+          "value": 21.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 178
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def_",
+          "value": 6.6
+        },
+        {
+          "key": "def",
+          "value": 19.0
+        },
+        {
+          "key": "atk",
+          "value": 19.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 179
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "eleMas",
+          "value": 16.0
+        },
+        {
+          "key": "critRate_",
+          "value": 3.9
+        },
+        {
+          "key": "def_",
+          "value": 6.6
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 180
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def_",
+          "value": 5.8
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.8
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 181
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 5.8
+        },
+        {
+          "key": "atk",
+          "value": 19.0
+        },
+        {
+          "key": "critRate_",
+          "value": 3.5
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 182
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 4.7
+        },
+        {
+          "key": "def_",
+          "value": 5.8
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "hp",
+          "value": 299.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 183
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 5.2
+        },
+        {
+          "key": "eleMas",
+          "value": 23.0
+        },
+        {
+          "key": "hp",
+          "value": 299.0
+        },
+        {
+          "key": "atk_",
+          "value": 5.8
+        }
+      ],
+      "location": "RaidenShogun",
+      "lock": false,
+      "id": 184
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp",
+          "value": 299.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 6.5
+        },
+        {
+          "key": "eleMas",
+          "value": 19.0
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 185
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 6.5
+        },
+        {
+          "key": "def",
+          "value": 19.0
+        },
+        {
+          "key": "hp_",
+          "value": 4.7
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 186
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def_",
+          "value": 5.1
+        },
+        {
+          "key": "eleMas",
+          "value": 21.0
+        },
+        {
+          "key": "hp",
+          "value": 239.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 187
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp",
+          "value": 299.0
+        },
+        {
+          "key": "critRate_",
+          "value": 3.9
+        },
+        {
+          "key": "def",
+          "value": 16.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 188
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 5.8
+        },
+        {
+          "key": "eleMas",
+          "value": 23.0
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 189
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def_",
+          "value": 7.3
+        },
+        {
+          "key": "hp",
+          "value": 239.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 190
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def_",
+          "value": 7.3
+        },
+        {
+          "key": "atk_",
+          "value": 4.7
+        },
+        {
+          "key": "def",
+          "value": 19.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 191
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 4.7
+        },
+        {
+          "key": "hp",
+          "value": 209.0
+        },
+        {
+          "key": "def",
+          "value": 23.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 192
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp",
+          "value": 269.0
+        },
+        {
+          "key": "atk_",
+          "value": 5.3
+        },
+        {
+          "key": "def",
+          "value": 19.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 193
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 5.2
+        },
+        {
+          "key": "def",
+          "value": 21.0
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 194
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp",
+          "value": 269.0
+        },
+        {
+          "key": "atk_",
+          "value": 5.8
+        },
+        {
+          "key": "hp_",
+          "value": 5.3
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 195
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 5.8
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def_",
+          "value": 5.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 196
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp",
+          "value": 209.0
+        },
+        {
+          "key": "hp_",
+          "value": 5.3
+        },
+        {
+          "key": "def",
+          "value": 23.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 197
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 5.8
+        },
+        {
+          "key": "hp_",
+          "value": 4.7
+        },
+        {
+          "key": "critRate_",
+          "value": 2.7
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 198
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp",
+          "value": 209.0
+        },
+        {
+          "key": "critRate_",
+          "value": 3.9
+        },
+        {
+          "key": "critDMG_",
+          "value": 6.2
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 199
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 6.5
+        },
+        {
+          "key": "hp_",
+          "value": 4.1
+        },
+        {
+          "key": "eleMas",
+          "value": 21.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 200
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 5.8
+        },
+        {
+          "key": "critRate_",
+          "value": 3.1
+        },
+        {
+          "key": "eleMas",
+          "value": 21.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 201
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "enerRech_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp",
+          "value": 269.0
+        },
+        {
+          "key": "atk_",
+          "value": 4.7
+        },
+        {
+          "key": "def",
+          "value": 16.0
+        },
+        {
+          "key": "atk",
+          "value": 18.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 202
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def_",
+          "value": 7.3
+        },
+        {
+          "key": "critDMG_",
+          "value": 6.2
+        },
+        {
+          "key": "atk",
+          "value": 18.0
+        },
+        {
+          "key": "def",
+          "value": 23.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 203
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp",
+          "value": 209.0
+        },
+        {
+          "key": "eleMas",
+          "value": 16.0
+        },
+        {
+          "key": "def_",
+          "value": 6.6
+        },
+        {
+          "key": "def",
+          "value": 19.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 204
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def",
+          "value": 16.0
+        },
+        {
+          "key": "atk",
+          "value": 16.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.8
+        },
+        {
+          "key": "atk_",
+          "value": 5.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 205
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "eleMas",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def",
+          "value": 16.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.8
+        },
+        {
+          "key": "hp",
+          "value": 269.0
+        },
+        {
+          "key": "atk",
+          "value": 16.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 206
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 3.9
+        },
+        {
+          "key": "enerRech_",
+          "value": 6.5
+        },
+        {
+          "key": "hp_",
+          "value": 4.1
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 207
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 19.0
+        },
+        {
+          "key": "def_",
+          "value": 5.1
+        },
+        {
+          "key": "critRate_",
+          "value": 3.5
+        },
+        {
+          "key": "hp",
+          "value": 269.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 208
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "enerRech_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "eleMas",
+          "value": 19.0
+        },
+        {
+          "key": "atk_",
+          "value": 4.7
+        },
+        {
+          "key": "hp",
+          "value": 299.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 209
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 19.0
+        },
+        {
+          "key": "def",
+          "value": 19.0
+        },
+        {
+          "key": "atk_",
+          "value": 4.1
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 210
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 6.2
+        },
+        {
+          "key": "atk",
+          "value": 16.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.2
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 211
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 19.0
+        },
+        {
+          "key": "def",
+          "value": 23.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 212
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 7.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.2
+        },
+        {
+          "key": "atk_",
+          "value": 5.3
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 213
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 6.5
+        },
+        {
+          "key": "atk",
+          "value": 16.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 5.4
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 214
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "geo_dmg_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp_",
+          "value": 5.3
+        },
+        {
+          "key": "atk",
+          "value": 14.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.8
+        },
+        {
+          "key": "hp",
+          "value": 209.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 215
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 5.2
+        },
+        {
+          "key": "def",
+          "value": 23.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 5.4
+        },
+        {
+          "key": "atk",
+          "value": 16.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 216
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "def_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 7.0
+        },
+        {
+          "key": "def",
+          "value": 21.0
+        },
+        {
+          "key": "atk",
+          "value": 16.0
+        },
+        {
+          "key": "atk_",
+          "value": 4.1
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 217
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 7.0
+        },
+        {
+          "key": "hp",
+          "value": 239.0
+        },
+        {
+          "key": "eleMas",
+          "value": 16.0
+        },
+        {
+          "key": "def_",
+          "value": 6.6
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 218
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def",
+          "value": 23.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 4.5
+        },
+        {
+          "key": "hp_",
+          "value": 5.3
+        },
+        {
+          "key": "hp",
+          "value": 299.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 219
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "def_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 19.0
+        },
+        {
+          "key": "eleMas",
+          "value": 19.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.2
+        },
+        {
+          "key": "atk_",
+          "value": 4.7
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 220
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "electro_dmg_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 3.9
+        },
+        {
+          "key": "hp",
+          "value": 299.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.2
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 221
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 7.0
+        },
+        {
+          "key": "def",
+          "value": 19.0
+        },
+        {
+          "key": "atk",
+          "value": 16.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 222
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "def_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp",
+          "value": 269.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.2
+        },
+        {
+          "key": "atk_",
+          "value": 4.1
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 223
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def_",
+          "value": 5.8
+        },
+        {
+          "key": "hp",
+          "value": 299.0
+        },
+        {
+          "key": "eleMas",
+          "value": 19.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 224
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "pyro_dmg_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "eleMas",
+          "value": 21.0
+        },
+        {
+          "key": "hp",
+          "value": 269.0
+        },
+        {
+          "key": "atk",
+          "value": 14.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 225
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "def_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 14.0
+        },
+        {
+          "key": "critRate_",
+          "value": 2.7
+        },
+        {
+          "key": "enerRech_",
+          "value": 6.5
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 226
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "electro_dmg_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 4.1
+        },
+        {
+          "key": "hp_",
+          "value": 4.1
+        },
+        {
+          "key": "critRate_",
+          "value": 2.7
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 227
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "eleMas",
+      "level": 0,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 5.2
+        },
+        {
+          "key": "atk_",
+          "value": 4.7
+        },
+        {
+          "key": "hp",
+          "value": 239.0
+        }
+      ],
+      "location": "RaidenShogun",
+      "lock": false,
+      "id": 228
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "cryo_dmg_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def",
+          "value": 19.0
+        },
+        {
+          "key": "eleMas",
+          "value": 16.0
+        },
+        {
+          "key": "critRate_",
+          "value": 3.1
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 229
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "critRate_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def",
+          "value": 16.0
+        },
+        {
+          "key": "atk_",
+          "value": 4.1
+        },
+        {
+          "key": "eleMas",
+          "value": 19.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 230
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "critDMG_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp",
+          "value": 299.0
+        },
+        {
+          "key": "critRate_",
+          "value": 3.1
+        },
+        {
+          "key": "atk",
+          "value": 14.0
+        },
+        {
+          "key": "def_",
+          "value": 7.3
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 231
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 6.5
+        },
+        {
+          "key": "critDMG_",
+          "value": 6.2
+        },
+        {
+          "key": "def",
+          "value": 23.0
+        },
+        {
+          "key": "hp",
+          "value": 209.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 232
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp",
+          "value": 299.0
+        },
+        {
+          "key": "atk",
+          "value": 19.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.8
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 233
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 4.5
+        },
+        {
+          "key": "eleMas",
+          "value": 23.0
+        },
+        {
+          "key": "atk_",
+          "value": 5.8
+        },
+        {
+          "key": "atk",
+          "value": 16.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 234
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "critRate_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 19.0
+        },
+        {
+          "key": "eleMas",
+          "value": 19.0
+        },
+        {
+          "key": "def",
+          "value": 23.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 5.4
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 235
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 16.0
+        },
+        {
+          "key": "atk_",
+          "value": 4.1
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 236
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "def_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 3.5
+        },
+        {
+          "key": "enerRech_",
+          "value": 6.5
+        },
+        {
+          "key": "atk_",
+          "value": 5.3
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 237
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "eleMas",
+          "value": 23.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.2
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 238
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 14.0
+        },
+        {
+          "key": "def",
+          "value": 19.0
+        },
+        {
+          "key": "eleMas",
+          "value": 16.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 239
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "critDMG_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp",
+          "value": 209.0
+        },
+        {
+          "key": "eleMas",
+          "value": 16.0
+        },
+        {
+          "key": "def_",
+          "value": 5.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 240
+    },
+    {
+      "setKey": "WanderersTroupe",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "critDMG_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 5.2
+        },
+        {
+          "key": "hp",
+          "value": 299.0
+        },
+        {
+          "key": "critRate_",
+          "value": 3.1
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 241
+    },
+    {
+      "setKey": "ViridescentVenerer",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "electro_dmg_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 6.2
+        },
+        {
+          "key": "def",
+          "value": 19.0
+        },
+        {
+          "key": "atk_",
+          "value": 4.1
+        },
+        {
+          "key": "atk",
+          "value": 14.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 242
+    },
+    {
+      "setKey": "ViridescentVenerer",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "geo_dmg_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def",
+          "value": 19.0
+        },
+        {
+          "key": "def_",
+          "value": 6.6
+        },
+        {
+          "key": "enerRech_",
+          "value": 4.5
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 243
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def",
+          "value": 16.0
+        },
+        {
+          "key": "def_",
+          "value": 6.6
+        },
+        {
+          "key": "atk_",
+          "value": 4.7
+        },
+        {
+          "key": "eleMas",
+          "value": 23.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 244
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def_",
+          "value": 5.8
+        },
+        {
+          "key": "atk",
+          "value": 18.0
+        },
+        {
+          "key": "atk_",
+          "value": 4.1
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 245
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def_",
+          "value": 5.1
+        },
+        {
+          "key": "critRate_",
+          "value": 3.9
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.2
+        },
+        {
+          "key": "eleMas",
+          "value": 23.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 246
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def",
+          "value": 19.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.8
+        },
+        {
+          "key": "atk_",
+          "value": 5.3
+        },
+        {
+          "key": "eleMas",
+          "value": 23.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 247
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 5.2
+        },
+        {
+          "key": "atk",
+          "value": 18.0
+        },
+        {
+          "key": "def",
+          "value": 21.0
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 248
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 2.7
+        },
+        {
+          "key": "def",
+          "value": 23.0
+        },
+        {
+          "key": "atk",
+          "value": 18.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 5.4
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 249
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp_",
+          "value": 4.7
+        },
+        {
+          "key": "atk_",
+          "value": 5.3
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 250
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 5.2
+        },
+        {
+          "key": "atk",
+          "value": 14.0
+        },
+        {
+          "key": "atk_",
+          "value": 4.1
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 251
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def_",
+          "value": 7.3
+        },
+        {
+          "key": "eleMas",
+          "value": 19.0
+        },
+        {
+          "key": "critRate_",
+          "value": 2.7
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 252
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def",
+          "value": 16.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 5.4
+        },
+        {
+          "key": "hp_",
+          "value": 4.1
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 253
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def",
+          "value": 16.0
+        },
+        {
+          "key": "critRate_",
+          "value": 2.7
+        },
+        {
+          "key": "def_",
+          "value": 5.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 254
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 4.1
+        },
+        {
+          "key": "critRate_",
+          "value": 3.1
+        },
+        {
+          "key": "eleMas",
+          "value": 21.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 255
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 4.1
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.0
+        },
+        {
+          "key": "atk",
+          "value": 14.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 256
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "flower",
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp_",
+          "value": 4.7
+        },
+        {
+          "key": "critRate_",
+          "value": 2.7
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 257
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 6.2
+        },
+        {
+          "key": "enerRech_",
+          "value": 6.5
+        },
+        {
+          "key": "def_",
+          "value": 5.8
+        },
+        {
+          "key": "eleMas",
+          "value": 23.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 258
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp_",
+          "value": 4.7
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 23.0
+        },
+        {
+          "key": "critRate_",
+          "value": 3.9
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 259
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp_",
+          "value": 4.7
+        },
+        {
+          "key": "critDMG_",
+          "value": 6.2
+        },
+        {
+          "key": "def",
+          "value": 23.0
+        },
+        {
+          "key": "critRate_",
+          "value": 2.7
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 260
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 4.7
+        },
+        {
+          "key": "hp_",
+          "value": 5.3
+        },
+        {
+          "key": "hp",
+          "value": 239.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.2
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 261
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "eleMas",
+          "value": 19.0
+        },
+        {
+          "key": "hp_",
+          "value": 4.1
+        },
+        {
+          "key": "def_",
+          "value": 5.8
+        },
+        {
+          "key": "atk_",
+          "value": 5.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 262
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 3.1
+        },
+        {
+          "key": "def_",
+          "value": 5.1
+        },
+        {
+          "key": "atk_",
+          "value": 4.1
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 263
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def",
+          "value": 21.0
+        },
+        {
+          "key": "atk_",
+          "value": 4.1
+        },
+        {
+          "key": "eleMas",
+          "value": 23.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 264
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def",
+          "value": 19.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 4.5
+        },
+        {
+          "key": "atk_",
+          "value": 5.3
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 265
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "eleMas",
+          "value": 19.0
+        },
+        {
+          "key": "hp_",
+          "value": 4.7
+        },
+        {
+          "key": "hp",
+          "value": 299.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 266
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "eleMas",
+          "value": 23.0
+        },
+        {
+          "key": "hp",
+          "value": 299.0
+        },
+        {
+          "key": "def_",
+          "value": 5.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 267
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp",
+          "value": 239.0
+        },
+        {
+          "key": "hp_",
+          "value": 5.3
+        },
+        {
+          "key": "def",
+          "value": 16.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 268
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 6.2
+        },
+        {
+          "key": "def",
+          "value": 23.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 4.5
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 269
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 4.7
+        },
+        {
+          "key": "critDMG_",
+          "value": 5.4
+        },
+        {
+          "key": "hp",
+          "value": 299.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 270
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "def_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def",
+          "value": 23.0
+        },
+        {
+          "key": "eleMas",
+          "value": 21.0
+        },
+        {
+          "key": "hp",
+          "value": 239.0
+        },
+        {
+          "key": "atk",
+          "value": 16.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 271
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "def_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def",
+          "value": 21.0
+        },
+        {
+          "key": "eleMas",
+          "value": 16.0
+        },
+        {
+          "key": "atk_",
+          "value": 5.3
+        },
+        {
+          "key": "hp",
+          "value": 269.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 272
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 18.0
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "critRate_",
+          "value": 2.7
+        },
+        {
+          "key": "hp",
+          "value": 239.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 273
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 3.9
+        },
+        {
+          "key": "atk",
+          "value": 16.0
+        },
+        {
+          "key": "eleMas",
+          "value": 23.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 274
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "def_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 4.1
+        },
+        {
+          "key": "hp",
+          "value": 239.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 5.4
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 275
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "eleMas",
+          "value": 16.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.8
+        },
+        {
+          "key": "def",
+          "value": 16.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 276
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "eleMas",
+          "value": 23.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.2
+        },
+        {
+          "key": "def",
+          "value": 16.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 277
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "eleMas",
+      "level": 0,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 2.7
+        },
+        {
+          "key": "critDMG_",
+          "value": 6.2
+        },
+        {
+          "key": "hp",
+          "value": 239.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 278
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "eleMas",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp_",
+          "value": 5.3
+        },
+        {
+          "key": "def",
+          "value": 16.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 279
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "sands",
+      "rarity": 5,
+      "mainStatKey": "eleMas",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 4.7
+        },
+        {
+          "key": "atk",
+          "value": 16.0
+        },
+        {
+          "key": "hp",
+          "value": 209.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 280
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "def_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 5.2
+        },
+        {
+          "key": "def",
+          "value": 16.0
+        },
+        {
+          "key": "atk_",
+          "value": 4.1
+        },
+        {
+          "key": "critRate_",
+          "value": 3.1
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 281
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "eleMas",
+          "value": 19.0
+        },
+        {
+          "key": "hp_",
+          "value": 5.3
+        },
+        {
+          "key": "enerRech_",
+          "value": 6.5
+        },
+        {
+          "key": "def",
+          "value": 16.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 282
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 4.5
+        },
+        {
+          "key": "critDMG_",
+          "value": 5.4
+        },
+        {
+          "key": "atk",
+          "value": 16.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 283
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def",
+          "value": 23.0
+        },
+        {
+          "key": "enerRech_",
+          "value": 4.5
+        },
+        {
+          "key": "atk",
+          "value": 19.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 284
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "dendro_dmg_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 7.8
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.8
+        },
+        {
+          "key": "atk",
+          "value": 18.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 285
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "physical_dmg_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 16.0
+        },
+        {
+          "key": "eleMas",
+          "value": 19.0
+        },
+        {
+          "key": "def",
+          "value": 19.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 286
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 19.0
+        },
+        {
+          "key": "hp",
+          "value": 269.0
+        },
+        {
+          "key": "hp_",
+          "value": 4.1
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 287
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 19.0
+        },
+        {
+          "key": "def",
+          "value": 19.0
+        },
+        {
+          "key": "hp",
+          "value": 269.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 288
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "def_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 5.3
+        },
+        {
+          "key": "eleMas",
+          "value": 16.0
+        },
+        {
+          "key": "def",
+          "value": 16.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 289
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "mainStatKey": "electro_dmg_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 19.0
+        },
+        {
+          "key": "critRate_",
+          "value": 3.5
+        },
+        {
+          "key": "hp_",
+          "value": 4.1
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 290
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 5.3
+        },
+        {
+          "key": "hp",
+          "value": 269.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.8
+        },
+        {
+          "key": "enerRech_",
+          "value": 5.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 291
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "critRate_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 18.0
+        },
+        {
+          "key": "hp",
+          "value": 209.0
+        },
+        {
+          "key": "hp_",
+          "value": 4.1
+        },
+        {
+          "key": "def",
+          "value": 23.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 292
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "enerRech_",
+          "value": 4.5
+        },
+        {
+          "key": "hp",
+          "value": 209.0
+        },
+        {
+          "key": "eleMas",
+          "value": 16.0
+        },
+        {
+          "key": "atk_",
+          "value": 5.3
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 293
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp",
+          "value": 299.0
+        },
+        {
+          "key": "eleMas",
+          "value": 16.0
+        },
+        {
+          "key": "def_",
+          "value": 5.1
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 294
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 14.0
+        },
+        {
+          "key": "atk_",
+          "value": 4.1
+        },
+        {
+          "key": "def_",
+          "value": 5.1
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 295
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "def_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 14.0
+        },
+        {
+          "key": "critRate_",
+          "value": 3.9
+        },
+        {
+          "key": "hp_",
+          "value": 4.7
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 296
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "def_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp",
+          "value": 299.0
+        },
+        {
+          "key": "atk",
+          "value": 19.0
+        },
+        {
+          "key": "def",
+          "value": 23.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 297
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "critDMG_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "def_",
+          "value": 5.8
+        },
+        {
+          "key": "hp",
+          "value": 269.0
+        },
+        {
+          "key": "atk",
+          "value": 19.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 298
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "heal_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 16.0
+        },
+        {
+          "key": "def_",
+          "value": 5.8
+        },
+        {
+          "key": "atk_",
+          "value": 5.8
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 299
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk",
+          "value": 18.0
+        },
+        {
+          "key": "def_",
+          "value": 6.6
+        },
+        {
+          "key": "def",
+          "value": 16.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 300
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "heal_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 2.7
+        },
+        {
+          "key": "def",
+          "value": 19.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 5.4
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 301
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "hp_",
+          "value": 5.3
+        },
+        {
+          "key": "def",
+          "value": 19.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 5.4
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 302
+    },
+    {
+      "setKey": "GladiatorsFinale",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "mainStatKey": "critDMG_",
+      "level": 0,
+      "substats": [
+        {
+          "key": "atk_",
+          "value": 4.1
+        },
+        {
+          "key": "eleMas",
+          "value": 19.0
+        },
+        {
+          "key": "hp",
+          "value": 239.0
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 303
+    },
+    {
+      "setKey": "BlizzardStrayer",
+      "slotKey": "plume",
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "level": 0,
+      "substats": [
+        {
+          "key": "eleMas",
+          "value": 19.0
+        },
+        {
+          "key": "critDMG_",
+          "value": 7.0
+        },
+        {
+          "key": "atk_",
+          "value": 4.1
+        },
+        {
+          "key": "enerRech_",
+          "value": 6.5
+        }
+      ],
+      "location": "",
+      "lock": false,
+      "id": 304
+    }
+  ],
+  "characters": [
+    {
+      "key": "Neuvillette",
+      "level": 90,
+      "constellation": 2,
+      "ascension": 6,
+      "talent": {
+        "auto": 10,
+        "skill": 9,
+        "burst": 9
+      }
+    },
+    {
+      "key": "Furina",
+      "level": 90,
+      "constellation": 0,
+      "ascension": 6,
+      "talent": {
+        "auto": 6,
+        "skill": 9,
+        "burst": 9
+      }
+    },
+    {
+      "key": "Jean",
+      "level": 90,
+      "constellation": 1,
+      "ascension": 6,
+      "talent": {
+        "auto": 6,
+        "skill": 6,
+        "burst": 8
+      }
+    },
+    {
+      "key": "Nahida",
+      "level": 90,
+      "constellation": 0,
+      "ascension": 6,
+      "talent": {
+        "auto": 6,
+        "skill": 9,
+        "burst": 9
+      }
+    },
+    {
+      "key": "KamisatoAyaka",
+      "level": 90,
+      "constellation": 0,
+      "ascension": 6,
+      "talent": {
+        "auto": 6,
+        "skill": 7,
+        "burst": 8
+      }
+    },
+    {
+      "key": "RaidenShogun",
+      "level": 90,
+      "constellation": 0,
+      "ascension": 6,
+      "talent": {
+        "auto": 6,
+        "skill": 8,
+        "burst": 7
+      }
+    },
+    {
+      "key": "TravelerHydro",
+      "level": 90,
+      "constellation": 6,
+      "ascension": 6,
+      "talent": {
+        "auto": 2,
+        "skill": 5,
+        "burst": 6
+      }
+    },
+    {
+      "key": "HuTao",
+      "level": 90,
+      "constellation": 0,
+      "ascension": 6,
+      "talent": {
+        "auto": 9,
+        "skill": 9,
+        "burst": 9
+      }
+    },
+    {
+      "key": "Sucrose",
+      "level": 90,
+      "constellation": 6,
+      "ascension": 6,
+      "talent": {
+        "auto": 6,
+        "skill": 9,
+        "burst": 9
+      }
+    },
+    {
+      "key": "Fischl",
+      "level": 90,
+      "constellation": 6,
+      "ascension": 6,
+      "talent": {
+        "auto": 8,
+        "skill": 8,
+        "burst": 7
+      }
+    },
+    {
+      "key": "Xingqiu",
+      "level": 90,
+      "constellation": 6,
+      "ascension": 6,
+      "talent": {
+        "auto": 6,
+        "skill": 9,
+        "burst": 9
+      }
+    },
+    {
+      "key": "Bennett",
+      "level": 90,
+      "constellation": 6,
+      "ascension": 6,
+      "talent": {
+        "auto": 6,
+        "skill": 8,
+        "burst": 9
+      }
+    },
+    {
+      "key": "Xiangling",
+      "level": 90,
+      "constellation": 6,
+      "ascension": 6,
+      "talent": {
+        "auto": 8,
+        "skill": 9,
+        "burst": 9
+      }
+    },
+    {
+      "key": "Mona",
+      "level": 80,
+      "constellation": 0,
+      "ascension": 5,
+      "talent": {
+        "auto": 6,
+        "skill": 6,
+        "burst": 8
+      }
+    },
+    {
+      "key": "Tartaglia",
+      "level": 80,
+      "constellation": 0,
+      "ascension": 5,
+      "talent": {
+        "auto": 6,
+        "skill": 7,
+        "burst": 6
+      }
+    },
+    {
+      "key": "Noelle",
+      "level": 80,
+      "constellation": 6,
+      "ascension": 5,
+      "talent": {
+        "auto": 6,
+        "skill": 6,
+        "burst": 6
+      }
+    },
+    {
+      "key": "Ningguang",
+      "level": 60,
+      "constellation": 6,
+      "ascension": 3,
+      "talent": {
+        "auto": 4,
+        "skill": 4,
+        "burst": 4
+      }
+    },
+    {
+      "key": "Diona",
+      "level": 60,
+      "constellation": 6,
+      "ascension": 3,
+      "talent": {
+        "auto": 1,
+        "skill": 1,
+        "burst": 1
+      }
+    },
+    {
+      "key": "Chongyun",
+      "level": 60,
+      "constellation": 2,
+      "ascension": 3,
+      "talent": {
+        "auto": 1,
+        "skill": 1,
+        "burst": 1
+      }
+    },
+    {
+      "key": "Yaoyao",
+      "level": 60,
+      "constellation": 1,
+      "ascension": 3,
+      "talent": {
+        "auto": 1,
+        "skill": 1,
+        "burst": 1
+      }
+    },
+    {
+      "key": "Barbara",
+      "level": 60,
+      "constellation": 2,
+      "ascension": 3,
+      "talent": {
+        "auto": 1,
+        "skill": 1,
+        "burst": 1
+      }
+    },
+    {
+      "key": "Chevreuse",
+      "level": 60,
+      "constellation": 1,
+      "ascension": 3,
+      "talent": {
+        "auto": 3,
+        "skill": 4,
+        "burst": 4
+      }
+    },
+    {
+      "key": "Aloy",
+      "level": 50,
+      "constellation": 0,
+      "ascension": 2,
+      "talent": {
+        "auto": 1,
+        "skill": 1,
+        "burst": 1
+      }
+    },
+    {
+      "key": "Qiqi",
+      "level": 50,
+      "constellation": 0,
+      "ascension": 2,
+      "talent": {
+        "auto": 2,
+        "skill": 2,
+        "burst": 2
+      }
+    },
+    {
+      "key": "Gorou",
+      "level": 50,
+      "constellation": 1,
+      "ascension": 2,
+      "talent": {
+        "auto": 2,
+        "skill": 2,
+        "burst": 2
+      }
+    },
+    {
+      "key": "Lynette",
+      "level": 50,
+      "constellation": 0,
+      "ascension": 2,
+      "talent": {
+        "auto": 2,
+        "skill": 2,
+        "burst": 2
+      }
+    },
+    {
+      "key": "KujouSara",
+      "level": 50,
+      "constellation": 5,
+      "ascension": 2,
+      "talent": {
+        "auto": 2,
+        "skill": 2,
+        "burst": 2
+      }
+    },
+    {
+      "key": "Beidou",
+      "level": 50,
+      "constellation": 6,
+      "ascension": 2,
+      "talent": {
+        "auto": 2,
+        "skill": 2,
+        "burst": 2
+      }
+    },
+    {
+      "key": "Razor",
+      "level": 50,
+      "constellation": 1,
+      "ascension": 2,
+      "talent": {
+        "auto": 2,
+        "skill": 2,
+        "burst": 2
+      }
+    },
+    {
+      "key": "Lisa",
+      "level": 50,
+      "constellation": 1,
+      "ascension": 2,
+      "talent": {
+        "auto": 2,
+        "skill": 2,
+        "burst": 2
+      }
+    },
+    {
+      "key": "Kirara",
+      "level": 50,
+      "constellation": 1,
+      "ascension": 2,
+      "talent": {
+        "auto": 2,
+        "skill": 2,
+        "burst": 2
+      }
+    },
+    {
+      "key": "Yanfei",
+      "level": 50,
+      "constellation": 3,
+      "ascension": 2,
+      "talent": {
+        "auto": 2,
+        "skill": 2,
+        "burst": 2
+      }
+    },
+    {
+      "key": "Amber",
+      "level": 50,
+      "constellation": 0,
+      "ascension": 2,
+      "talent": {
+        "auto": 1,
+        "skill": 1,
+        "burst": 1
+      }
+    },
+    {
+      "key": "Nilou",
+      "level": 40,
+      "constellation": 0,
+      "ascension": 1,
+      "talent": {
+        "auto": 1,
+        "skill": 1,
+        "burst": 1
+      }
+    },
+    {
+      "key": "Diluc",
+      "level": 40,
+      "constellation": 1,
+      "ascension": 1,
+      "talent": {
+        "auto": 1,
+        "skill": 1,
+        "burst": 1
+      }
+    },
+    {
+      "key": "YunJin",
+      "level": 40,
+      "constellation": 1,
+      "ascension": 1,
+      "talent": {
+        "auto": 1,
+        "skill": 1,
+        "burst": 1
+      }
+    },
+    {
+      "key": "Faruzan",
+      "level": 40,
+      "constellation": 0,
+      "ascension": 1,
+      "talent": {
+        "auto": 1,
+        "skill": 1,
+        "burst": 1
+      }
+    },
+    {
+      "key": "ShikanoinHeizou",
+      "level": 40,
+      "constellation": 0,
+      "ascension": 1,
+      "talent": {
+        "auto": 1,
+        "skill": 1,
+        "burst": 1
+      }
+    },
+    {
+      "key": "Sayu",
+      "level": 40,
+      "constellation": 1,
+      "ascension": 1,
+      "talent": {
+        "auto": 1,
+        "skill": 1,
+        "burst": 1
+      }
+    },
+    {
+      "key": "Freminet",
+      "level": 40,
+      "constellation": 0,
+      "ascension": 1,
+      "talent": {
+        "auto": 1,
+        "skill": 1,
+        "burst": 1
+      }
+    },
+    {
+      "key": "Rosaria",
+      "level": 40,
+      "constellation": 1,
+      "ascension": 1,
+      "talent": {
+        "auto": 1,
+        "skill": 1,
+        "burst": 1
+      }
+    },
+    {
+      "key": "Kaeya",
+      "level": 40,
+      "constellation": 1,
+      "ascension": 1,
+      "talent": {
+        "auto": 1,
+        "skill": 1,
+        "burst": 1
+      }
+    },
+    {
+      "key": "Dori",
+      "level": 40,
+      "constellation": 1,
+      "ascension": 1,
+      "talent": {
+        "auto": 1,
+        "skill": 1,
+        "burst": 1
+      }
+    },
+    {
+      "key": "Collei",
+      "level": 40,
+      "constellation": 5,
+      "ascension": 1,
+      "talent": {
+        "auto": 1,
+        "skill": 1,
+        "burst": 1
+      }
+    },
+    {
+      "key": "Thoma",
+      "level": 40,
+      "constellation": 1,
+      "ascension": 1,
+      "talent": {
+        "auto": 1,
+        "skill": 1,
+        "burst": 1
+      }
+    },
+    {
+      "key": "Gaming",
+      "level": 20,
+      "constellation": 0,
+      "ascension": 1,
+      "talent": {
+        "auto": 1,
+        "skill": 1,
+        "burst": 1
+      }
+    }
+  ],
+  "materials": {
+    "Mora": 16109311,
+    "AdventurersExperience": 55,
+    "SlimeConcentrate": 51,
+    "SlimeSecretions": 16,
+    "SlimeCondensate": 2,
+    "OminousMask": 11,
+    "StainedMask": 59,
+    "DamagedMask": 360,
+    "ForbiddenCurseScroll": 4,
+    "SealedScroll": 186,
+    "DiviningScroll": 972,
+    "WeatheredArrowhead": 12,
+    "SharpArrowhead": 37,
+    "FirmArrowhead": 134,
+    "BlackCrystalHorn": 37,
+    "BlackBronzeHorn": 132,
+    "HeavyHorn": 1113,
+    "LeyLineSprout": 24,
+    "DeadLeyLineLeaves": 68,
+    "DeadLeyLineBranch": 713,
+    "ChaosCore": 16,
+    "ChaosCircuit": 43,
+    "ChaosDevice": 237,
+    "MistGrassWick": 20,
+    "MistGrass": 99,
+    "MistGrassPollen": 386,
+    "InspectorsSacrificialKnife": 11,
+    "AgentsSacrificialKnife": 57,
+    "HuntersSacrificialKnife": 234,
+    "LieutenantsInsignia": 71,
+    "SergeantsInsignia": 334,
+    "RecruitsInsignia": 1455,
+    "GoldenRavenInsignia": 11,
+    "SilverRavenInsignia": 133,
+    "TreasureHoarderInsignia": 1236,
+    "EnergyNectar": 13,
+    "ShimmeringNectar": 72,
+    "WhopperflowerNectar": 751,
+    "FossilizedBoneShard": 17,
+    "SturdyBoneShard": 81,
+    "FragileBoneShard": 400,
+    "FamedHandguard": 2,
+    "KageuchiHandguard": 28,
+    "OldHandguard": 215,
+    "ChaosOculus": 54,
+    "ChaosAxis": 181,
+    "ChaosGear": 690,
+    "PolarizingPrism": 20,
+    "CrystalPrism": 68,
+    "DismalPrism": 340,
+    "SpectralNucleus": 24,
+    "SpectralHeart": 42,
+    "SpectralHusk": 109,
+    "ConcealedTalon": 20,
+    "ConcealedUnguis": 103,
+    "ConcealedClaw": 373,
+    "DeathlyStatuette": 3,
+    "DarkStatuette": 31,
+    "GloomyStatuette": 25,
+    "CrystallineCystDust": 31,
+    "LuminescentPollen": 90,
+    "FungalSpores": 249,
+    "RobustFungalNucleus": 28,
+    "DormantFungalNucleus": 98,
+    "InactivatedFungalNucleus": 388,
+    "RichRedBrocade": 39,
+    "TrimmedRedSilk": 213,
+    "FadedRedSatin": 805,
+    "ChaosBolt": 14,
+    "ChaosModule": 57,
+    "ChaosStorage": 218,
+    "RadiantPrism": 21,
+    "TurbidPrism": 86,
+    "DamagedPrism": 293,
+    "MarkedShell": 17,
+    "SturdyShell": 51,
+    "DesiccatedShell": 194,
+    "WanderersBloomingFlower": 14,
+    "TreasuredFlower": 55,
+    "AFlowerYetToBloom": 192,
+    "XenochromaticCrystal": 69,
+    "TransoceanicChunk": 20,
+    "TransoceanicPearl": 214,
+    "ArtificedDynamicGear": 36,
+    "MechanicalSpurGear": 193,
+    "MeshingGear": 834,
+    "NewbornTaintedHydroPhantasm": 1,
+    "ScoopOfTaintedWater": 140,
+    "DropOfTaintedWater": 510,
+    "AlienLifeCore": 22,
+    "ForeignSynapse": 78,
+    "RiftCore": 325,
+    "OperativesConstancy": 15,
+    "OperativesStandardPocketWatch": 57,
+    "OldOperativesPocketWatch": 199,
+    "ChasmlightFin": 10,
+    "LunarFin": 39,
+    "FeatheryFin": 140,
+    "DvalinsClaw": 1,
+    "DvalinsSigh": 111,
+    "TailOfBoreas": 1,
+    "RingOfBoreas": 2,
+    "SpiritLocketOfBoreas": 1,
+    "TuskOfMonocerosCaeli": 6,
+    "ShadowOfTheWarrior": 5,
+    "DragonLordsCrown": 2,
+    "GildedScale": 3,
+    "MoltenMoment": 1,
+    "HellfireButterfly": 2,
+    "MirrorOfMushin": 1,
+    "DakasBell": 11,
+    "WorldspanFern": 2,
+    "PrimordialGreenbloom": 1,
+    "LightlessSilkString": 5,
+    "LightlessEyeOfTheMaelstrom": 4,
+    "HurricaneSeed": 27,
+    "LightningPrism": 0,
+    "BasaltPillar": 4,
+    "EverflameSeed": 109,
+    "CleansingHeart": 111,
+    "CrystallineBloom": 1,
+    "PerpetualHeart": 6,
+    "SmolderingPearl": 34,
+    "DewOfRepudiation": 1,
+    "DragonheirsFalseFin": 2,
+    "MajesticHookedBeak": 2,
+    "ThunderclapFruitcore": 3,
+    "QuelledCreeper": 10,
+    "EvergloomRing": 6,
+    "ArtificedSpareClockworkComponentCoppelia": 2,
+    "EmperorsResolution": 5,
+    "FontemerUnihorn": 8,
+    "WaterThatFailedToTranscend": 5,
+    "CloudseamScale": 2,
+    "AgnidusAgateGemstone": 1,
+    "AgnidusAgateChunk": 3,
+    "AgnidusAgateFragment": 28,
+    "AgnidusAgateSliver": 46,
+    "VarunadaLazuriteFragment": 11,
+    "VarunadaLazuriteSliver": 23,
+    "NagadusEmeraldGemstone": 2,
+    "NagadusEmeraldChunk": 1,
+    "NagadusEmeraldFragment": 23,
+    "NagadusEmeraldSliver": 29,
+    "VajradaAmethystGemstone": 1,
+    "VajradaAmethystChunk": 9,
+    "VajradaAmethystFragment": 28,
+    "VajradaAmethystSliver": 161,
+    "VayudaTurquoiseGemstone": 1,
+    "VayudaTurquoiseChunk": 2,
+    "VayudaTurquoiseFragment": 12,
+    "VayudaTurquoiseSliver": 10,
+    "ShivadaJadeChunk": 1,
+    "ShivadaJadeFragment": 53,
+    "ShivadaJadeSliver": 54,
+    "PrithivaTopazGemstone": 1,
+    "PrithivaTopazChunk": 7,
+    "PrithivaTopazFragment": 101,
+    "PrithivaTopazSliver": 114,
+    "PhilosophiesOfFreedom": 15,
+    "GuideToFreedom": 3,
+    "TeachingsOfFreedom": 2,
+    "PhilosophiesOfResistance": 1,
+    "GuideToResistance": 30,
+    "TeachingsOfResistance": 1,
+    "GuideToBallad": 16,
+    "TeachingsOfBallad": 7,
+    "PhilosophiesOfProsperity": 7,
+    "GuideToProsperity": 70,
+    "TeachingsOfProsperity": 66,
+    "PhilosophiesOfDiligence": 3,
+    "GuideToDiligence": 3,
+    "TeachingsOfDiligence": 0,
+    "GuideToGold": 1,
+    "TeachingsOfGold": 16,
+    "PhilosophiesOfTransience": 16,
+    "GuideToTransience": 1,
+    "TeachingsOfTransience": 1,
+    "PhilosophiesOfElegance": 10,
+    "GuideToElegance": 10,
+    "TeachingsOfElegance": 0,
+    "PhilosophiesOfLight": 10,
+    "GuideToLight": 16,
+    "TeachingsOfLight": 76,
+    "PhilosophiesOfAdmonition": 22,
+    "GuideToAdmonition": 31,
+    "TeachingsOfAdmonition": 72,
+    "PhilosophiesOfIngenuity": 3,
+    "GuideToIngenuity": 1,
+    "TeachingsOfIngenuity": 75,
+    "PhilosophiesOfPraxis": 15,
+    "GuideToPraxis": 1,
+    "TeachingsOfPraxis": 1,
+    "PhilosophiesOfEquity": 25,
+    "GuideToEquity": 6,
+    "PhilosophiesOfJustice": 33,
+    "GuideToJustice": 0,
+    "TeachingsOfJustice": 5141,
+    "PhilosophiesOfOrder": 4,
+    "GuideToOrder": 2,
+    "TeachingsOfOrder": 43,
+    "CrownOfInsight": 24,
+    "FragmentOfDecarabiansEpic": 2,
+    "DebrisOfDecarabiansCity": 67,
+    "TileOfDecarabiansTower": 58,
+    "BorealWolfsNostalgia": 3,
+    "BorealWolfsBrokenFang": 1,
+    "BorealWolfsCrackedTooth": 25,
+    "BorealWolfsMilkTooth": 21,
+    "ShacklesOfTheDandelionGladiator": 1,
+    "ChainsOfTheDandelionGladiator": 9,
+    "FettersOfTheDandelionGladiator": 16,
+    "RelicFromGuyun": 4,
+    "LustrousStoneFromGuyun": 1,
+    "LuminousSandsFromGuyun": 15,
+    "MistVeiledPrimoElixir": 1,
+    "MistVeiledGoldElixir": 5,
+    "BrokenGobletOfThePristineSea": 11,
+    "WineGobletOfThePristineSea": 36,
+    "SilverGobletOfThePristineSea": 3,
+    "DrossOfPureSacredDewdrop": 1,
+    "SublimationOfPureSacredDewdrop": 33,
+    "SpringOfPureSacredDewdrop": 4,
+    "ChapterOfAnAncientChord": 36,
+    "MovementOfAnAncientChord": 7,
+    "EchoOfScorchingMight": 5,
+    "RemnantGlowOfScorchingMight": 11,
+    "OasisGardensReminiscence": 2,
+    "OasisGardensKindness": 11,
+    "CopperTalismanOfTheForestDew": 4,
+    "IronTalismanOfTheForestDew": 11,
+    "MaskOfTheWickedLieutenant": 3,
+    "NarukamisWisdom": 3,
+    "NarukamisJoy": 4,
+    "CoralBranchOfADistantSea": 14,
+    "JeweledBranchOfADistantSea": 18,
+    "JadeBranchOfADistantSea": 4,
+    "GrainOfAerosiderite": 23,
+    "PieceOfAerosiderite": 18,
+    "MistVeiledMercuryElixir": 16,
+    "VitalizedDragontooth": 4,
+    "NorthlanderSwordBillet": 2,
+    "NorthlanderBowBillet": 3,
+    "NorthlanderClaymoreBillet": 5,
+    "NorthlanderPolearmBillet": 5,
+    "MidlanderSwordBillet": 2,
+    "MidlanderBowBillet": 2,
+    "MidlanderClaymoreBillet": 2,
+    "MidlanderCatalystBillet": 4,
+    "MidlanderPolearmBillet": 3,
+    "IronChunk": 18,
+    "WhiteIronChunk": 842,
+    "CrystalChunk": 2251,
+    "MagicalCrystalChunk": 13,
+    "Starsilver": 91,
+    "AmethystLump": 4,
+    "CondessenceCrystal": 121,
+    "Wolfhook": 56,
+    "Valberry": 250,
+    "Cecilia": 70,
+    "WindwheelAster": 94,
+    "PhilanemoMushroom": 43,
+    "SmallLampGrass": 41,
+    "CallaLily": 112,
+    "DandelionSeed": 30,
+    "JueyunChili": 271,
+    "NoctilucousJade": 39,
+    "SilkFlower": 40,
+    "GlazeLily": 123,
+    "Qingxin": 121,
+    "Starconch": 37,
+    "Violetgrass": 44,
+    "CorLapis": 17,
+    "ClearwaterJade": 54,
+    "Onikabuto": 60,
+    "CrystalMarrow": 48,
+    "Dendrobium": 129,
+    "NakuWeed": 140,
+    "SeaGanoderma": 210,
+    "SangoPearl": 19,
+    "FluorescentFungus": 46,
+    "RukkhashavaMushrooms": 62,
+    "Padisarah": 27,
+    "NilotpalaLotus": 68,
+    "KalpalataLotus": 10,
+    "HennaBerry": 36,
+    "SandGreasePupa": 1,
+    "MourningFlower": 30,
+    "Trishiraite": 2,
+    "Scarab": 32,
+    "BerylConch": 78,
+    "RomaritimeFlower": 114,
+    "LumidouceBell": 245,
+    "RainbowRose": 115,
+    "Lumitoile": 72,
+    "LakelightLily": 46,
+    "SubdetectionUnit": 60,
+    "SpringOfTheFirstDewdrop": 74,
+    "Horsetail": 2091,
+    "MistFlowerCorolla": 38,
+    "FlamingFlowerStamen": 174,
+    "ElectroCrystal": 26,
+    "ButterflyWings": 123,
+    "Frog": 131,
+    "LuminescentSpine": 55,
+    "LizardTail": 218,
+    "CrystalCore": 20,
+    "LoachPearl": 21,
+    "Viparyas": 28,
+    "PluieLotus": 1303,
+    "Mushroom": 870,
+    "SweetFlower": 722,
+    "Carrot": 436,
+    "Radish": 494,
+    "Snapdragon": 1815,
+    "Mint": 866,
+    "Wheat": 194,
+    "Cabbage": 351,
+    "Pinecone": 382,
+    "LotusHead": 388,
+    "Berry": 111151,
+    "RawMeat": 1984,
+    "BirdEgg": 521,
+    "Matsutake": 312,
+    "Fowl": 2043,
+    "Crab": 36,
+    "Salt": 181,
+    "Onion": 41,
+    "Pepper": 113,
+    "Milk": 2,
+    "Tomato": 154,
+    "Potato": 212,
+    "Fish": 48,
+    "Tofu": 153,
+    "Almond": 66,
+    "BambooShoot": 9,
+    "Rice": 120,
+    "ShrimpMeat": 95,
+    "ChilledMeat": 22,
+    "EelMeat": 9,
+    "GlabrousBeans": 36,
+    "MysteriousMeat": 95,
+    "CoffeeBeans": 109,
+    "FermentedJuice": 43,
+    "Seagrass": 415,
+    "LavenderMelon": 316,
+    "HarraFruit": 60,
+    "ZaytunPeach": 545,
+    "SumeruRose": 389,
+    "Marcotte": 321,
+    "Tidalga": 14,
+    "ChenyuAdeptea": 33,
+    "CrabRoe": 22,
+    "Flour": 31,
+    "Cream": 168,
+    "SmokedFowl": 43,
+    "Butter": 109,
+    "Ham": 40,
+    "Sugar": 32,
+    "Cheese": 40,
+    "Bacon": 43,
+    "Sausage": 95,
+    "Spice": 1114,
+    "BirchWood": 216,
+    "CuihuaWood": 14,
+    "PineWood": 21,
+    "BambooSegment": 843,
+    "FragrantCedarWood": 524,
+    "FirWood": 257,
+    "YumemiruWood": 1,
+    "MapleWood": 108,
+    "AraliaWood": 1,
+    "OtogiWood": 6,
+    "Brightwood": 1,
+    "KarmaphalaWood": 1,
+    "MountainDateWood": 1,
+    "AthelWood": 1,
+    "CypressWood": 8,
+    "Fabric": 276,
+    "RedDye": 44,
+    "YellowDye": 145,
+    "BlueDye": 76,
+    "FruitPasteBait": 66,
+    "RedrotBait": 140,
+    "FalseWormBait": 980,
+    "FakeFlyBait": 75,
+    "SugardewBait": 47,
+    "SourBait": 64,
+    "FlashingMaintenanceMekBait": 143,
+    "Medaka": 7,
+    "GlazeMedaka": 13,
+    "SweetFlowerMedaka": 8,
+    "AizenMedaka": 41,
+    "Dawncatcher": 9,
+    "LungedStickleback": 1,
+    "Betta": 6,
+    "VenomspineFish": 7,
+    "AkaiMaou": 4,
+    "GoldenKoi": 2,
+    "RustyKoi": 5,
+    "BrownShirakodai": 6,
+    "PurpleShirakodai": 3,
+    "TeaColoredShirakodai": 13,
+    "RaimeiAngelfish": 4,
+    "Pufferfish": 4,
+    "BitterPufferfish": 7,
+    "DivdaRay": 6,
+    "MaintenanceMekGoldLeader": 9,
+    "MaintenanceMekPlatinumCollection": 14,
+    "MaintenanceMekSituationController": 9,
+    "MaintenanceMekWaterBodyCleaner": 10,
+    "MaintenanceMekInitialConfiguration": 21,
+    "BlazingHeartfeatherBass": 14,
+    "RipplingHeartfeatherBass": 19,
+    "StreamingAxeMarlin": 48,
+    "SandstormAngler": 4,
+    "FormaloRay": 6
+  }
+}
